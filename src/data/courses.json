@@ -1,5 +1,513 @@
 [
   {
+    "title": "Affinity 3: The Complete Design Course – Beginner to Pro",
+    "slug": "affinity-3-the-complete-design-course-beginner-to-pro",
+    "provider": "Udemy",
+    "category": "Affinity Designer",
+    "categorySlug": "affinity-designer",
+    "instructor": "Tim Wilson",
+    "instructorSlug": "tim-wilson",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/118115738_05c3.jpg",
+    "rating": 4.7,
+    "reviews": 570,
+    "level": "All Level",
+    "duration": "28.5 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "Vector, Pixel & Layout Tools - Create illustrations, posters, edit images and create multi-page designs & brochures",
+    "image": "https://img-c.udemycdn.com/course/480x270/6913905_465e_2.jpg",
+    "url": "https://trk.udemy.com/VOMYeJ",
+    "language": "English",
+    "certificate": true,
+    "students": 3595,
+    "sections": 53,
+    "lectures": 503,
+    "access": "Akses",
+    "requirements": "No prior design experience — perfect for beginners and those with some knowledge The free Affinity Studio installed on your computer",
+    "learn": [
+      "Create illustrations and graphics by drawing, transforming and combining shapes, using strokes, fills, gradients and blend modes.",
+      "How to create characters from start to finish",
+      "Design multi-page layouts using typography, text flow, color management (RGB/CMYK) and layout tools.",
+      "Correct and enhance images using color balance, blending techniques, and pixel-based adjustments.",
+      "Navigate confidently between the Vector, Pixel, and Layout studios and understand when to use each one.",
+      "Work with layers, Bezier curves, selections, masks and cutouts to edit images and build creative compositions.",
+      "Export your designs in multiple formats for print, web, social media, and professional publishing.",
+      "Duplication, Pen tool, Symbols, History",
+      "Create a vector illustration advert from start to finish"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 66,
+        "duration": "3.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 60,
+        "duration": "3.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 92,
+        "duration": "5.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 67,
+        "duration": "3.8h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 97,
+        "duration": "5.5h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 66,
+        "duration": "3.8h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 55,
+        "duration": "3.1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Tim divides his time between training, and undertaking design and photography projects. He has trained a range of companies including BBC, Disney, Aardman, Sky, Nissan, Ford, British Airways, Virgin, Barclays, KPMG, NHS, the Times and Adobe amongst many others.\n\n\n\nTim spent many years as a lecturer for Graphic Design and Photography Honour Degree students at universities. He loves sharing his passion for design and this is reflected by the enthusiasm from his students who rebook his courses to continue their professional development.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Affinity 3: The Complete Design Course – Beginner to Pro suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 570 students, our Udemy course reviews put it above most Affinity Designer alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Affinity 3: The Complete Design Course – Beginner to Pro is a all level Affinity Designer course from Tim Wilson on Udemy. It runs about 28.5 hours, and holds 4.7★ from 570 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Affinity Designer",
+    "skipIf": "You already work professionally in Affinity Designer and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Adobe Illustrator CC – Advanced Training Course",
+    "slug": "adobe-illustrator-cc-advanced-training-course",
+    "provider": "Udemy",
+    "category": "Adobe Illustrator",
+    "categorySlug": "adobe-illustrator",
+    "instructor": "Daniel Walter Scott",
+    "instructorSlug": "daniel-walter-scott",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/11614232_b0fc.jpg",
+    "rating": 4.7,
+    "reviews": 1088,
+    "level": "All Level",
+    "duration": "10 hours",
+    "updated": "11/2026",
+    "description": "In this Adobe Illustrator Advanced course we'll learn Advanced techniques for graphic design, logo design &amp; illustration",
+    "image": "https://img-c.udemycdn.com/course/480x270/1623798_db31_6.jpg",
+    "url": "https://trk.udemy.com/YVMnGq",
+    "language": "English",
+    "certificate": true,
+    "students": 62912,
+    "sections": 17,
+    "lectures": 102,
+    "access": "Akses",
+    "requirements": "Any version of Adobe Photoshop, preferably the CC (Creative Cloud) version. Basic knowledge of Illustrator is required. I recommend watching my Illustrator Essentials course before this course. If you know how to draw simple icons & you already know what an anchor point is. Then this course if for you.",
+    "learn": [
+      "101 Lectures 10+ hours of content",
+      "How to use Text to Vector Ai",
+      "How to use Text to Pattern Ai",
+      "How to use Generative Recolor",
+      "When to use the Scissor Tool, Eraser Tool & Knife Tool",
+      "Advanced Shape Builder Uses",
+      "The differences between the Pathfinder Vs Shape Builder",
+      "How to use the Join tool & Joining Path Ends",
+      "Advanced Pen Tool Tricks",
+      "Width Tool Advanced Techniques",
+      "The Curvature Tool",
+      "How to master corners with corner widget effects",
+      "How to work with Compound Paths",
+      "The difference between Expand & Expand Appearance",
+      "How to create Graphic Styles",
+      "How to make Symbols",
+      "How to use the Smooth ToolAdvanced use of Simplify Path",
+      "What Live Shape Effects are for",
+      "How to make Repeating Grids & Concentric Circles",
+      "How to make Random Objects",
+      "Advanced Keyboard Shortcuts in Illustrator",
+      "How to add a Gradient on a Stroke",
+      "How to add a Gradient in Text",
+      "How to use the Freeform Gradient tool",
+      "How to use Advanced Color Swatches",
+      "How to use Global Color Swatches",
+      "What is the difference between RGB vs CMYK color modes?",
+      "How to proof colors",
+      "How to use Pantone Spot Colors",
+      "Recolor Artwork & Changing all colors at once",
+      "How to use Blending Modes",
+      "How to work with Images & Blending Modes",
+      "How to make Black & White Images",
+      "Learn Advanced Workflow Tricks",
+      "All the Super Selection Mastery",
+      "How to use the History Panel",
+      "Advanced Fonts Tricks & Tips",
+      "Use Retype to know what Font is being used",
+      "How to put Text Inside a Letter or Shape",
+      "How to use the Touch Type Tool",
+      "How to add a Connected Stroke Around Multiple Shapes",
+      "How to Offset a Stroke with Text",
+      "How to make a Bar Chart in Illustrator",
+      "How to make a Pie Chart in Illustrator",
+      "Layer Power Moves",
+      "Advanced Artboard & Pages Tricks",
+      "How to Unlink vs Embedded Images",
+      "How to Crop Images Rather than Mask",
+      "How to Mask Inside Text & Multiple Shapes",
+      "How to you use the Puppet Warp Tool",
+      "How to use the Distort Envelope Shape & Type",
+      "How to use the Envelope Mesh",
+      "How to blend lines together",
+      "How to make a Linocut Effect",
+      "How to make 3D Gradient Lettering Blends",
+      "How to spin text into a ring",
+      "How to turn text into a 3D donut shape",
+      "How to make a Duotone image effect",
+      "How to make a Roughen Stamp Vector Effect",
+      "How to make a Neon Sign Glow Effect",
+      "How to use a Halftone Effect using Plugins",
+      "Advanced Exporting Assets Tricks in Illustrator",
+      "How to use the Dimension Tool"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 11,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 13,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 10,
+        "duration": "1h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 16,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 18,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 17,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 17,
+        "duration": "1.6h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Sharing is who I am, and teaching is where I am at my best, because I've been on both sides of that equation, and getting to deliver useful training is my meaningful way to be a part of the creative community.\n\nI've spent a long time watching others learn, and teach, to refine how I work with you to be efficient, useful and, most importantly, memorable. I want you to carry what I've shown you into a bright future.\n\nI have a wife (a lovely Irish girl) and kids. I have lived and worked in many places (as Kiwis tend to do) – but most of my 14+ years of creating and teaching has had one overriding theme: bringing others along for the ride as we all try to change the world with our stories, our labours of love and our art.\n\nI'm a certified Adobe instructor (ACI) in Ireland. I'm also an Adobe Certified Expert (ACE) and have completed the Adobe Certified Associate training (ACA). And I don't just do Adobe. Remember, media is a very broad term – digital blew out the borders, so we are all constantly learning.\n\nI've been teaching for 14+ years. I come from being a media designer and content creator – so I understand exactly where you're at now. I've been there. I love this stuff. Print, digital publishing, web and video. I can see how it all connects. And I can see how we can share those connections.\n\nI built Bring Your Own Laptop in Ireland, New Zealand, Australia & online. I have a great team working with me to keep BYOL at the top of Adobe and digital media training. I understand business, I have one – so I know how important it is to get it right and make it work for you.\n\nNow my focus is on Udemy. It's my mission to bring you the best training for digital media on Udemy.\n\nDaniel Walter Scott",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Adobe Illustrator CC – Advanced Training Course suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 1,088 students, our Udemy course reviews put it above most Adobe Illustrator alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Adobe Illustrator CC – Advanced Training Course is a all level Adobe Illustrator course from Daniel Walter Scott on Udemy. It runs about 10 hours, and holds 4.7★ from 1,088 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Adobe Illustrator",
+    "skipIf": "You already work professionally in Adobe Illustrator and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Adobe Illustrator Masterclass 2026 — From Beginner to Pro",
+    "slug": "adobe-illustrator-masterclass-2026-from-beginner-to-pro",
+    "provider": "Udemy",
+    "category": "Illustration",
+    "categorySlug": "illustration",
+    "instructor": "The Takeoff College",
+    "instructorSlug": "the-takeoff-college",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/307595885_2e7f_3.jpg",
+    "rating": 5,
+    "reviews": 5,
+    "level": "All Level",
+    "duration": "1 hour",
+    "updated": "11/2026",
+    "description": "Learn Adobe Illustrator from scratch and create professional-grade vector designs, logos, illustrations, and more.",
+    "image": "https://img-c.udemycdn.com/course/480x270/6731281_2913.jpg",
+    "url": "https://trk.udemy.com/k4rMGM",
+    "language": "English",
+    "certificate": true,
+    "students": 185,
+    "sections": 14,
+    "lectures": 46,
+    "access": "Akses",
+    "requirements": "No prior design experience needed—this course starts at beginner level Adobe Illustrator installed (we’ll cover free trial installation) A computer with basic system requirements for Adobe Creative Cloud Willingness to learn and experiment with your creativity",
+    "learn": [
+      "Master Adobe Illustrator’s interface and essential tools from scratch",
+      "Design complex vector graphics, logos, and illustrations",
+      "Work with shapes, paths, masks, and strokes like a pro",
+      "Create and manipulate text for professional designs",
+      "Use artboards and export your work for print and web",
+      "Boost your creative workflow with tips, shortcuts, and best practices"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 6,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 5,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 6,
+        "duration": "0.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "“The runway is ready. Are you ready for takeoff?”\n\nThis is The Takeoff College — where modern education meets elegance, precision, and purpose. We are an independent international platform that delivers highly refined, deeply practical, and professionally designed online courses in English, crafted for the modern learner who values time, results, and world-class standards.\n\nWe don’t aim to be traditional. We aim to be transformative.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Adobe Illustrator Masterclass 2026 — From Beginner to Pro suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 5★ average from 5 students, our Udemy course reviews put it above most Illustration alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Adobe Illustrator Masterclass 2026 — From Beginner to Pro is a all level Illustration course from The Takeoff College on Udemy. It runs about 1 hour, and holds 5★ from 5 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Illustration",
+    "skipIf": "You already work professionally in Illustration and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Adobe Premiere Pro Masterclass: Video Editing in Premiere",
+    "slug": "adobe-premiere-pro-masterclass-video-editing-in-premiere",
+    "provider": "Udemy",
+    "category": "Adobe Premiere Pro",
+    "categorySlug": "adobe-premiere-pro",
+    "instructor": "Phil Ebiner",
+    "instructorSlug": "phil-ebiner",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/317821_3cb5_13.jpg",
+    "rating": 4.5,
+    "reviews": 565545,
+    "level": "All Level",
+    "duration": "17.5 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "Updated for 2027: Beginner to Advanced Adobe Premiere Pro Video Editing | Free 1-Hour Crash Course | Make Better Videos",
+    "image": "https://img-c.udemycdn.com/course/480x270/926512_6fdf_10.jpg",
+    "url": "https://trk.udemy.com/QYMndY",
+    "language": "English",
+    "certificate": true,
+    "students": 3581590,
+    "sections": 28,
+    "lectures": 255,
+    "access": "Akses",
+    "requirements": "Students should have Adobe Premiere Pro installed on their computers to follow along. There are A LOT OF PRACTICE EXERCISES throughout this course with downloadable practice clips. We want you to follow along. We teach this course using the Adobe Premiere Pro CC (creative cloud) versions, so it would be best if you're using CC. But you can still learn using CS6, CS5, CS4, or even CS3!",
+    "learn": [
+      "Master Premiere Pro and be CONFIDENT Editing Your Own Videos",
+      "Edit an entire video from beginning to end, using professional and efficient techniques.",
+      "By the end of the course, you'll have edited your promo video with the supplied footage (video clips, photos, graphics, music, etc.), or your own footage!",
+      "Start a project with the right settings for any type of video, from any camera.",
+      "Export and save your videos for 4K & High Definition playback.",
+      "Edit your videos, and make them more dynamic with cutaway footage and photos.",
+      "Design clean and professional titles for you videos.",
+      "Add motion to your titles, photos, and videos... making them more visually interesting.",
+      "Color correct your video to fix issues with white balance and exposure.",
+      "Add a feeling to your video with color grading.",
+      "Apply visual effects such as stabilizing shaky video, removing grain, and making video more cinematic with overlays.",
+      "Edit green screen footage and, add backgrounds that actually look good."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 28,
+        "duration": "1.9h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 47,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 39,
+        "duration": "2.7h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 38,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 43,
+        "duration": "2.9h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 30,
+        "duration": "2.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 30,
+        "duration": "2.1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi! I'm an educator, photographer, filmmaker, and founder of Video School and Photography & Friends. Through my online courses and creative community, I’ve helped millions of students around the world learn practical skills in photography, video production, design, and more. My goal is to make creative skills feel accessible, useful, and encouraging, whether you’re picking up a camera for the first time or looking to take your work to the next level.\n\nMy teaching style is clear, supportive, and hands-on. I break complex topics into simple steps, explain the “why” behind each technique, and share real-world examples you can immediately apply. As a photographer and filmmaker, I believe great creative work is not just about gear or settings, but about storytelling, intention, observation, and connection. My goal is to help you feel confident, inspired, and capable of bringing your own creative ideas to life.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Adobe Premiere Pro Masterclass: Video Editing in Premiere suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 565,545 students, our Udemy course reviews put it above most Adobe Premiere Pro alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Adobe Premiere Pro Masterclass: Video Editing in Premiere is a all level Adobe Premiere Pro course from Phil Ebiner on Udemy. It runs about 17.5 hours, and holds 4.5★ from 565,545 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Adobe Premiere Pro",
+    "skipIf": "You already work professionally in Adobe Premiere Pro and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "[NEW] SY0-801 CompTIA Security+ v8 Complete Course + Labs",
     "slug": "comptia-security-exam-voucher",
     "provider": "Udemy",
