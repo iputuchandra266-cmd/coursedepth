@@ -1,5 +1,472 @@
 [
   {
+    "title": "Decoding DevOps – From Basics to Advanced Projects with AI",
+    "slug": "decoding-devops-from-basics-to-advanced-projects-with-ai",
+    "provider": "Udemy",
+    "category": "DevOps",
+    "categorySlug": "devops",
+    "instructor": "Imran Teli",
+    "instructorSlug": "imran-teli",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/143478232_13ee_3.jpg",
+    "rating": 4.5,
+    "reviews": 54733,
+    "level": "All Level",
+    "duration": "63.5 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "Master DevOps with AWS, Docker, Kubernetes, GCP, GitHub Actions, ArgoCD, GitOps, Terraform, Monitoring & AI",
+    "image": "https://img-c.udemycdn.com/course/480x270/4039556_ebb3_9.jpg",
+    "url": "https://trk.udemy.com/7Xvq0g",
+    "language": "English",
+    "certificate": true,
+    "students": 297000,
+    "sections": 32,
+    "lectures": 378,
+    "access": "Akses",
+    "requirements": "Basic Computer Knowledge",
+    "learn": [
+      "Learn DevOps from total scratch",
+      "Linux and Server Management (Gemini CLI)",
+      "Networking fundamentals & Vagrant setup",
+      "YAML, JSON, and Bash scripting with GitHub Copilot (AI)",
+      "AWS Cloud (IAM, EC2, S3, RDS, EBS, ELB, Systems Manager, Lambda, VPC, Amazon Q, CloudWatch, Auto Scaling, Route 53)",
+      "Build & Test Automation using Git, Maven, Jenkins, GitHub Actions, and GitLab CI/CD",
+      "CI/CD Pipelines and DevOps Projects with Nexus, SonarQube & Slack integration",
+      "Python scripting Basics and for Automation and AWS tasks with Amazon Q (AI code assistant)",
+      "Infrastructure as Code using Terraform (VPC, modules, backends)",
+      "Configuration Management using Ansible",
+      "Monitoring & Observability with Prometheus, Grafana, Loki, Alert manager & Alloy",
+      "Docker and Kubernetes (production-grade setup, Helm with AI, Lens)",
+      "AWS DevOps Services: CodeCommit, CodeBuild, CodePipeline, Beanstalk, Lambda",
+      "GitOps Project — Build a complete GitOps deployment platform using GitHub Actions, Kubernetes, Helm, and ArgoCD."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 59,
+        "duration": "9.9h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 53,
+        "duration": "8.9h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 56,
+        "duration": "9.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 61,
+        "duration": "10.2h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 37,
+        "duration": "6.2h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 57,
+        "duration": "9.6h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 55,
+        "duration": "9.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hey, I’m Imran Teli — Founder & CEO of HKH Infotech, and a passionate DevOps consultant and trainer who lives to turn complex infrastructure nightmares into smooth, scalable, and fully automated realities.\n\nWith over a decade of real-world experience (including high-stakes cloud operations at Cisco WebEx), I’ve designed, implemented, and optimized CI/CD pipelines, Infrastructure-as-Code ecosystems, Kubernetes orchestrations, and cloud-native workflows for startups and large enterprises alike. At HKH Infotech, we help companies slash deployment times by 70%+, eliminate downtime risks, and ship value faster through battle-tested GitOps and DevOps practices.\n\nTeaching is where my consulting experience truly shines. As one of Udemy’s bestselling DevOps instructors with 272,000+ students and a consistent 4.6/5 rating, I don’t just teach tools — I teach you how to build production-grade systems that survive real traffic, scale effortlessly, and evolve with your business.\n\nMy flagship course — Decoding DevOps: From Basics to Advanced Projects with AI — is constantly updated (latest refresh: 2025) and packed with hands-on labs: Linux mastery → Docker & Kubernetes → Terraform & Ansible → Jenkins/GitHub Actions/GitLab CI → Prometheus/Grafana → ArgoCD GitOps → AI-assisted troubleshooting and beyond. Students call it “the only DevOps course that actually gets you job-ready” because every section ends with a deployable artifact you can showcase in interviews or production.\n\nMy training philosophy is simple:\n\n80% hands-on projects, 20% crystal-clear theory — all distilled from real consulting war stories.\n\nWhether you’re a complete beginner or a seasoned engineer looking to level up to cloud-native and GitOps, my courses and HKH Infotech consulting services are built to accelerate your journey.\n\nOutside of work, I’m a lifelong learner obsessed with the latest in cloud-native tech, open-source contributions, and mentoring the next generation of DevOps rockstars.\n\nReady to stop configuring and start shipping?\n\nJoin global students and countless HKH clients who’ve already made the leap. Let’s build the future of reliable, high-velocity software — together.\n\n\n\nLet’s make chaos obsolete. ?\n\n– Imran Teli\n\nFounder, HKH Infotech\n\nBestselling DevOps Instructor | DevOps Consultant | Cloud-Native Architect",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Decoding DevOps – From Basics to Advanced Projects with AI suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 54,733 students, our Udemy course reviews put it above most DevOps alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Decoding DevOps – From Basics to Advanced Projects with AI is a all level DevOps course from Imran Teli on Udemy. It runs about 63.5 hours, and holds 4.5★ from 54,733 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through DevOps",
+    "skipIf": "You already work professionally in DevOps and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "The Git & Github Bootcamp",
+    "slug": "the-git-github-bootcamp",
+    "provider": "Udemy",
+    "category": "Git",
+    "categorySlug": "git",
+    "instructor": "Colt Steele",
+    "instructorSlug": "colt-steele",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/4466306_6fd8_3.jpg",
+    "rating": 4.7,
+    "reviews": 609215,
+    "level": "All Level",
+    "duration": "17 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "Master the essentials and the tricky bits: rebasing, squashing, stashing, reflogs, blobs, trees, & more!",
+    "image": "https://img-c.udemycdn.com/course/480x270/3792262_6b0c_2.jpg",
+    "url": "https://trk.udemy.com/B5va9y",
+    "language": "English",
+    "certificate": true,
+    "students": 218602,
+    "sections": 20,
+    "lectures": 190,
+    "access": "Akses",
+    "requirements": "Basic computer skills",
+    "learn": [
+      "Understand how Git works behind the scenes",
+      "Explain the difference Git objects: trees, blobs, commits, and annotated tags",
+      "Master the essential Git workflow: adding & committing",
+      "Work with Git branches",
+      "Perform Git merges and resolve merge conflicts",
+      "Use Git diff to reveal changes over time",
+      "Master Git stashing",
+      "Undo changes using git restore, git revert, and git reset",
+      "Work with local and remote repositories",
+      "Master collaboration workflows: pull requests, \"fork & clone\", etc.",
+      "Squash, clean up, and rewrite history using interactive rebase",
+      "Retrieve \"lost\" work using git reflogs",
+      "Write custom and powerful Git aliases",
+      "Mark releases and versions using Git tags",
+      "Host static websites using Github Pages",
+      "Create markdown READMEs",
+      "Share code and snippets using Github Gists"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 20,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 34,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 24,
+        "duration": "2.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 32,
+        "duration": "2.8h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 25,
+        "duration": "2.3h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 30,
+        "duration": "2.7h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 25,
+        "duration": "2.1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi! I'm Colt. I'm a developer with a serious love for teaching. I've spent the last few years teaching people to program at 2 different immersive bootcamps where I've helped hundreds of people become web developers and change their lives. My graduates work at companies like Google, Salesforce, and Square.\n\nMost recently, I led Galvanize's SF's 6 month immersive program as Lead Instructor and Curriculum Director. After graduating from my class, 94% of my students went on to receive full-time developer roles. I also worked at Udacity as a Senior Course Developer on the web development team where I got to reach thousands of students daily.\n\nI’ve since focused my time on bringing my classroom teaching experience to an online environment. In 2016 I launched my Web Developer Bootcamp course, which has since gone on to become one of the best selling and top rated courses on Udemy. I was also voted Udemy’s Best New Instructor of 2016.\n\nI've spent years figuring out the \"formula\" to teaching technical skills in a classroom environment, and I'm really excited to finally share my expertise with you. I can confidently say that my online courses are without a doubt the most comprehensive ones on the market.\n\nJoin me on this crazy adventure!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is The Git & Github Bootcamp suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 609,215 students, our Udemy course reviews put it above most Git alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "The Git & Github Bootcamp is a all level Git course from Colt Steele on Udemy. It runs about 17 hours, and holds 4.7★ from 609,215 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Git",
+    "skipIf": "You already work professionally in Git and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "MySQL for Beginners: Learn SQL with a Real Database Project",
+    "slug": "mysql-for-beginners-learn-sql-with-a-real-database-project",
+    "provider": "Udemy",
+    "category": "MySQL",
+    "categorySlug": "mysql",
+    "instructor": "Prabha | MLStack Labs",
+    "instructorSlug": "prabha-mlstack-labs",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/348049133_4f98_6.jpg",
+    "rating": 4.9,
+    "reviews": 14,
+    "level": "All Level",
+    "duration": "15 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "MySQL, SQL for Beginners, SQL Queries, Joins, Database Design, MySQL Workbench, SQL Data Analysis, SQL Project",
+    "image": "https://img-c.udemycdn.com/course/480x270/7439599_3863_5.jpg",
+    "url": "https://trk.udemy.com/JkMXYE",
+    "language": "English",
+    "certificate": true,
+    "students": 33,
+    "sections": 21,
+    "lectures": 179,
+    "access": "Akses",
+    "requirements": "No programming or database experience is needed: every word and every query is explained from the start A computer where you can install free software (MySQL Server and a SQL tool); the course is recorded on Windows Basic computer skills: downloading and installing a program, opening folders and typing An internet connection to download MySQL and the course files",
+    "learn": [
+      "Explain databases, DBMS, SQL and MySQL, and read tables, rows, columns, data types, primary keys and foreign keys",
+      "Install MySQL Server, connect MySQL Workbench or SQL Notebook Studio in VS Code, and run and save your first queries",
+      "Build your own database with CREATE TABLE, INSERT, UPDATE, DELETE and ALTER TABLE, and protect it with constraints",
+      "Query a real employee database with SELECT, WHERE, ORDER BY, LIMIT, DISTINCT, calculated columns and NULL handling",
+      "Transform text, numbers and dates with SQL functions and CASE, and summarize data with GROUP BY and HAVING",
+      "Combine tables with INNER, LEFT, RIGHT, self and cross JOINs, and avoid the joins that inflate counts and totals",
+      "Solve multi-step questions with subqueries, CTEs, UNION and window functions such as ROW_NUMBER, RANK and LAG",
+      "Design related tables with one-to-many and many-to-many relationships, junction tables and normalization",
+      "Change data safely with transactions, COMMIT, ROLLBACK and SAVEPOINT, and speed up queries with views and indexes",
+      "Check every result for grain, counts, NULLs and duplicates, and complete an employee database analysis project"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 30,
+        "duration": "2.5h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 28,
+        "duration": "2.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 29,
+        "duration": "2.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 17,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 30,
+        "duration": "2.5h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 20,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 25,
+        "duration": "2.1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, I’m Prabha. I teach computer science and artificial intelligence, from the first building blocks to complete, working systems. My lessons begin with a real problem and a small, real example. I build every idea up in front of you and run it for real, so what you see on screen is what you will get on your own computer.\n\nMy teaching spans the core of computer science and the fast-moving world of AI: programming, databases and SQL, data analysis, machine learning and deep learning, large language models, software engineering and system design. I make each course for learners who want to know why something works, not only how to type it.\n\nI meet every course at the level of its learners. If you are a complete beginner, I explain every new word the first time it appears. If you are a working developer, I show you the design choices and trade-offs behind each step. Either way, every course ends with something you have built yourself and understand.\n\nMy goal is simple: you should never have to guess why your code works.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is MySQL for Beginners: Learn SQL with a Real Database Project suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.9★ average from 14 students, our Udemy course reviews put it above most MySQL alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "MySQL for Beginners: Learn SQL with a Real Database Project is a all level MySQL course from Prabha | MLStack Labs on Udemy. It runs about 15 hours, and holds 4.9★ from 14 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through MySQL",
+    "skipIf": "You already work professionally in MySQL and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Python OOP: Object Oriented Programming From Beginner to Pro",
+    "slug": "python-oop-object-oriented-programming-from-beginner-to-pro",
+    "provider": "Udemy",
+    "category": "Object-Oriented Programming (OOP)",
+    "categorySlug": "object-oriented-programming-oop",
+    "instructor": "Danny Adams",
+    "instructorSlug": "danny-adams",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/108152488_06dd.jpg",
+    "rating": 4.5,
+    "reviews": 332,
+    "level": "All Level",
+    "duration": "6.5 hours",
+    "updated": "11/2026",
+    "bestseller": true,
+    "description": "Everything you need to develop great object oriented software. Classes, objects, polymorphism, SOLID, Design Patterns...",
+    "image": "https://img-c.udemycdn.com/course/480x270/6341221_65ef_3.jpg",
+    "url": "https://trk.udemy.com/k4rEAd",
+    "language": "English",
+    "sections": 7,
+    "lectures": 89,
+    "requirements": "Just the very basics of Python: variables, functions, if statements, for loops. You need no knowledge of object-oriented programming to take this course. I will teach you from the very basics to an advanced level.",
+    "learn": [
+      "Go from complete OOP beginner to being confident and ready to get a job working on OOP software",
+      "Learn the basics of OOP: creating classes, objects, attributes, methods, access modifiers, abstract classes, getters & setters, properties, static attributes...",
+      "Understand crucial OOP concepts with examples: encapsulation, abstraction, inheritance, polymorphism, coupling, composition, dependency injection",
+      "The five SOLID principles show you how to assign responsibilities to classes and manage relationships between them",
+      "The \"Gang of Four\" Design Patterns: proven solutions to recurring problems in software design, so you don't have to reinvent the wheel",
+      "Unified Modelling Language (UML) for visually modelling classes and the relationships between them in a standardised way"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 14,
+        "duration": "1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 11,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 13,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 18,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 12,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 12,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 9,
+        "duration": "0.8h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 11/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Hi! I'm a freelance software developer and technical writer. I build fullstack web applications, Shopify apps, mobile apps, and WordPress plugins and themes. I have experience with many programming languages and frameworks from working on a wide range of projects, including React, Django, Node, Laravel, .Net, Spring and PosgreSQL. But Python is currently the language I enjoy working with the most!\n\n\n\nI am also a technical writer and enjoy writing tech blog posts, books, videos and courses. I sporadically create content for FreeCodeCamp’s blog and YouTube channel.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Python OOP: Object Oriented Programming From Beginner to Pro suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 11/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 332 students, our Udemy course reviews put it above most Object-Oriented Programming (OOP) alternatives."
+      }
+    ],
+    "certificate": true,
+    "students": 522,
+    "access": "Lifetime access",
+    "moneyBack": true,
+    "summary": "Python OOP: Object Oriented Programming From Beginner to Pro is a all level Object-Oriented Programming (OOP) course from Danny Adams on Udemy. It runs about 6.5 hours, and holds 4.5★ from 332 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Object-Oriented Programming (OOP)",
+    "skipIf": "You already work professionally in Object-Oriented Programming (OOP) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "CISSP 2027: 1500 Practice Test Questions (All 8 Domains)",
     "slug": "cissp-2027-1500-practice-test-questions-all-8-domains",
     "provider": "Udemy",
