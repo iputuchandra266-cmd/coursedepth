@@ -1,5 +1,433 @@
 [
   {
+    "title": "AWS AI Business Strategist (AIB-C01) | 5 Practice Exams",
+    "slug": "aws-ai-business-strategist-aib-c01-5-practice-exams",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Nikolai Schuler",
+    "instructorSlug": "nikolai-schuler",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/99103732_8c1e_4.jpg",
+    "rating": 4.5,
+    "reviews": 3,
+    "level": "All Level",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "AWS Certified AI Business Strategist AIB-C01: 325 scenario-based questions, all exam domains and detailed explanations",
+    "image": "https://img-c.udemycdn.com/course/480x270/7392397_dfb8_2.jpg",
+    "url": "https://trk.udemy.com/m4YvPM",
+    "language": "English",
+    "certificate": true,
+    "students": 111,
+    "access": "Akses",
+    "learn": [
+      "Prepare confidently for the AWS Certified AI Business Strategist (AIB-C01) exam with 5 full-length practice tests of 65 scenario-based questions.",
+      "Identify knowledge gaps across AI fundamentals, AI strategy and business value, responsible AI governance, and AI transformation readiness.",
+      "Master the exam format, MOST, FIRST and LEAST question styles, Choose Two questions, and the time management needed within 130 minutes.",
+      "Strengthen your ability to choose the right generative AI approach, AWS service, and adoption strategy for real business scenarios.",
+      "Practice applying concepts such as ROI and business cases, the AWS CAF for AI, risk and governance controls, and scaling AI across a company.",
+      "Build confidence through detailed explanations that clarify why each answer is correct and why every other option is not.",
+      "Assess your exam readiness through timed, full-length practice exams and domain-level performance results."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 4,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 6,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 4,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 6,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 7,
+        "duration": "2h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Are you thinking about pursuing a career as a Data Analyst or Data Scientist?\n\nDo you ever think that your career could take a leap forward if you would have more knowledge and skills in the world of data?\n\nPerhaps you are even feeling overwhelmed by the number of courses available or by the fact that your life is already too full to concentrate on one more course?\n\n\n\nI am Nikolai Schuler, I am a data scientist and BI consultant, and I have been there too...\n\nA few years ago I noticed that the world of data benefits from many new tools and technologies. However, I also realized that it is extremely difficult to get trained in the field: Practical courses with real quality content are rare and are often structured in such a way that they are incompatible with a working life full of other tasks and activities.\n\nWhile going through hours of research and training, I came up with the idea of creating a course that would offer extremely valuable content but that would be at the same time easy to follow due to its structure.\n\nMy goal is to help as many people as possible to pursue their desired career in this new Digital Age by enabling them to upgrade their data analysis skills. I am proud to say that I am heading in the right direction as my courses have already found their audience in over 170 countries and received thousands of positive feedbacks.\n\n\n\nI am super excited about equipping you with the skillset to master Data Science and Data Analytics! If you are looking for quality AND approachable training, then jump onboard! I am really looking forward to leveling up your IT skills.\n\n\n\n-- German version --\n\nIn meiner Arbeit als Data Scientist sehe ich, dass in der heutigen Zeit neue Tools riesige Vorteile bringen und sie nicht mehr wegzudenken sind. Allerdings sehe ich auch, dass es nicht immer leicht ist, sich neben der täglichen Arbeit in diese neuen Tools einzuarbeiten.\n\nMir selbst ist es auch schwer gefallen Kurse zu finden, die einerseits qualitativ hochwertig und andererseits verständlich und gut strukturiert sind.\n\nAus diesem Grund habe ich mich dazu entschlossen, selbst strukturierte und praxisorientierte Kurse zu erstellen.\n\nDa ich sowohl für einfache Anwender als auch für Datenspezialisten Einweisungen in Power BI und anderen Tools gebe, bin ich einerseits technischer Spezialist, habe aber andererseits auch ein gutes Gefühl für die, die nicht die reinen Datenspezialisten sind.\n\nMir zu überlegen, wie man das Wissen wirklich sinnvoll und verständlich vermitteln kann, ist das, was mir dabei Freude macht.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS AI Business Strategist (AIB-C01) | 5 Practice Exams suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 3 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 27,
+    "moneyBack": true,
+    "summary": "AWS AI Business Strategist (AIB-C01) | 5 Practice Exams is a all level AWS course from Nikolai Schuler on Udemy. It runs about 8h, and holds 4.5★ from 3 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified AI Business Strategist AIB-C01: Practice Exams",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-practice-exams",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "NeoFlow Intelligence",
+    "instructorSlug": "neoflow-intelligence",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/280856593_ab47_2.jpg",
+    "rating": 5,
+    "reviews": 1,
+    "level": "All Level",
+    "duration": "6 practice",
+    "updated": "12/2026",
+    "description": "720 AWS Certified AI Business Strategist practice questions, each answer fully explained. Full-length practice tests.",
+    "image": "https://img-c.udemycdn.com/course/480x270/7439505_d70c.jpg",
+    "url": "https://trk.udemy.com/6km19r",
+    "language": "English",
+    "certificate": true,
+    "students": 1,
+    "access": "Akses",
+    "learn": [
+      "Build exam confidence with 6 AWS Certified AI Business Strategist AIB-C01 exam simulations (720 fully explained questions) covering all 4 Domains.",
+      "Test your knowledge of all AWS Certified AI Business Strategist AIB-C01 Domains.",
+      "Identify your weak areas in all AWS Certified AI Business Strategist AIB-C01 Domains.",
+      "Improve your ability to analyze AWS Certified AI Business Strategist AIB-C01 questions from a AI Business Strategist’s perspective."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 6,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 5,
+        "duration": "1.6h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 5,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 4,
+        "duration": "1.4h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "NeoFlow Intelligence is a technology education brand focused on practical learning in cybersecurity, artificial intelligence, automation, and digital skills. Our goal is to create clear, structured, and practical courses that help learners build confidence, improve their technical knowledge, and prepare for professional challenges in the technology field. We focus on accessible explanations, real-world examples, and practice-based learning.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist AIB-C01: Practice Exams suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 5★ average from 1 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "sections": 5,
+    "lectures": 25,
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist AIB-C01: Practice Exams is a all level AWS course from NeoFlow Intelligence on Udemy. It runs about 6 practice, and holds 5★ from 1 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified AI Business Strategist (AIB-C01) Exam Guide",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-exam-guide",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Ankit Mistry : 300,000+ Students",
+    "instructorSlug": "ankit-mistry-300000-students",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/30225_9479_10.jpg",
+    "rating": 4.5,
+    "reviews": 15,
+    "level": "All Level",
+    "duration": "4 hours",
+    "updated": "12/2026",
+    "description": "Prepare for AWS AIB-C01 with AI Strategy, Business Value, Governance, Responsible AI & Transformation",
+    "image": "https://img-c.udemycdn.com/course/480x270/7329109_b7d1_2.jpg",
+    "url": "https://trk.udemy.com/L071qZ",
+    "language": "English",
+    "certificate": true,
+    "students": 90,
+    "sections": 8,
+    "lectures": 30,
+    "access": "Akses",
+    "requirements": "No programming or coding experience is required. No prior machine learning or data science experience is required. No hands-on AWS experience is required. Basic familiarity with business processes and decision-making is helpful. An interest in AI, generative AI, and how organizations can use AI to create business value is recommended. Basic familiarity with cloud computing concepts can be helpful, but it is not mandatory.",
+    "learn": [
+      "Understand core AI concepts, including algorithms, models, training, inference, and predictions.",
+      "Differentiate between AI, machine learning, and generative AI, and understand how they are used in business.",
+      "Understand structured and unstructured data, data quality, prompt engineering, tokens, context windows, RAG, and fine-tuning.",
+      "Identify when AI, AI agents, or traditional rule-based automation is the right solution for a business problem.",
+      "Identify high-value AI use cases and connect AI capabilities to measurable business outcomes.",
+      "Evaluate Build vs. Buy vs. Partner decisions and prioritize AI initiatives based on value, feasibility, and strategic fit.",
+      "Measure AI business value using KPIs, baselines, ROI, productivity gains, cost savings, and revenue impact.",
+      "Understand AI costs, competitive advantage, business model transformation, and AI investment decisions.",
+      "Apply responsible AI principles and understand AI governance, risk classification, compliance, human oversight, security, bias, hallucinations, model drift",
+      "Assess organizational AI readiness across leadership, data, culture, technology, and governance.",
+      "Understand AI transformation, change management, workforce development, AI literacy, executive sponsorship, and cross-functional collaboration.",
+      "Understand how organizations move AI initiatives from experimentation and pilots to enterprise-scale deployment.",
+      "Develop the business and strategic knowledge needed to prepare for the AWS Certified AI Business Strategist (AIB-C01) exam."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 5,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 3,
+        "duration": "0.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 5,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 5,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 4,
+        "duration": "0.5h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 3,
+        "duration": "0.5h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I am Ankit Mistry, a full-time technology educator with a Master's degree from IIT Kharagpur, specializing in Machine Learning and Artificial Intelligence.\n\nWith over 8 years of professional industry experience as a Software Developer at a leading private investment bank, I bring a combination of academic knowledge, industry experience, and a passion for simplifying complex technologies.\n\nToday, I am proud to have taught over 300,000 learners worldwide, with more than 42,000 student reviews on Udemy.\n\nMy teaching focuses on helping students, IT professionals, developers, and aspiring technology specialists build relevant skills, prepare for industry-recognized certifications, and advance their careers.\n\nMy areas of expertise include:\n\nArtificial Intelligence: Generative AI, Large Language Models (LLMs), Agentic AI, AI Agents, and AI Automation.\n\nAI Development Tools: Claude AI, Claude Code, GitHub Copilot, Gemini, Vertex AI, and AI-powered software development.\n\nCloud Computing: Google Cloud Platform (GCP), Microsoft Azure, and Amazon Web Services (AWS).\n\nData Engineering & Analytics: BigQuery, Databricks, modern data platforms, and cloud-based data engineering.\n\nCloud Architecture & DevOps: Cloud infrastructure, application deployment, automation, security, and cost optimization.\n\nIT Certifications: Exam-oriented learning, certification preparation, scenario-based explanations, and practice tests.\n\nMy teaching philosophy\n\nI believe that even the most complex technology can be understood when explained in a simple, structured, and practical way.\n\nMy courses are designed around:\n\nShort, focused, and easy-to-understand video lectures.\n\nClear explanations of complex technical concepts.\n\nReal-world examples and industry-relevant scenarios.\n\nStep-by-step hands-on demonstrations where applicable.\n\nStructured, exam-oriented certification preparation.\n\nContent updates that reflect evolving technologies.\n\nIn a world where technology is constantly evolving, continuous learning is no longer optional—it is essential.\n\nMy mission is to make advanced technologies accessible, simplify the learning journey, and empower learners to grow with confidence in an increasingly AI-driven world.\n\nLearn continuously. Stay relevant. Build your future.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist (AIB-C01) Exam Guide suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 15 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist (AIB-C01) Exam Guide is a all level AWS course from Ankit Mistry : 300,000+ Students on Udemy. It runs about 4 hours, and holds 4.5★ from 15 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "AWS AI Business Strategist | AIB-C01 | Full Exam Prep",
+    "slug": "aws-ai-business-strategist-aib-c01-full-exam-prep",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Nikolai Schuler",
+    "instructorSlug": "nikolai-schuler",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/99103732_8c1e_4.jpg",
+    "rating": 4.5,
+    "reviews": 7,
+    "level": "All Level",
+    "duration": "5.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "The ONLY course you need to PASS the AWS AI Business Strategist Exam | Hands-on | Incl. 2 FULL Practice Exams!",
+    "image": "https://img-c.udemycdn.com/course/480x270/7441597_32f8_3.jpg",
+    "url": "https://trk.udemy.com/ZV7z3q",
+    "language": "English",
+    "certificate": true,
+    "students": 95,
+    "sections": 8,
+    "lectures": 60,
+    "access": "Akses",
+    "requirements": "No coding, prior AWS certification, or hands-on AWS experience is required. Basic familiarity with AI concepts is helpful.",
+    "learn": [
+      "Explain predictive and generative AI, how models learn, and how data quality affects their results.",
+      "Compare Amazon Bedrock, Amazon SageMaker AI, and Amazon Quick for common business needs.",
+      "Prioritize AI use cases, weigh build, buy, or partner options, and measure business value with KPIs, ROI, and total cost of ownership.",
+      "Evaluate AI risks and choose governance controls, including human oversight, guardrails, and monitoring.",
+      "Assess AI readiness and plan the changes in people, processes, and technology needed to scale a pilot.",
+      "Prepare for the AIB-C01 exam by reviewing its format and applying a strategy for scenario-based questions."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 7,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 10,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 10,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 8,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 9,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 7,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 9,
+        "duration": "0.8h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Are you thinking about pursuing a career as a Data Analyst or Data Scientist?\n\nDo you ever think that your career could take a leap forward if you would have more knowledge and skills in the world of data?\n\nPerhaps you are even feeling overwhelmed by the number of courses available or by the fact that your life is already too full to concentrate on one more course?\n\n\n\nI am Nikolai Schuler, I am a data scientist and BI consultant, and I have been there too...\n\nA few years ago I noticed that the world of data benefits from many new tools and technologies. However, I also realized that it is extremely difficult to get trained in the field: Practical courses with real quality content are rare and are often structured in such a way that they are incompatible with a working life full of other tasks and activities.\n\nWhile going through hours of research and training, I came up with the idea of creating a course that would offer extremely valuable content but that would be at the same time easy to follow due to its structure.\n\nMy goal is to help as many people as possible to pursue their desired career in this new Digital Age by enabling them to upgrade their data analysis skills. I am proud to say that I am heading in the right direction as my courses have already found their audience in over 170 countries and received thousands of positive feedbacks.\n\n\n\nI am super excited about equipping you with the skillset to master Data Science and Data Analytics! If you are looking for quality AND approachable training, then jump onboard! I am really looking forward to leveling up your IT skills.\n\n\n\n-- German version --\n\nIn meiner Arbeit als Data Scientist sehe ich, dass in der heutigen Zeit neue Tools riesige Vorteile bringen und sie nicht mehr wegzudenken sind. Allerdings sehe ich auch, dass es nicht immer leicht ist, sich neben der täglichen Arbeit in diese neuen Tools einzuarbeiten.\n\nMir selbst ist es auch schwer gefallen Kurse zu finden, die einerseits qualitativ hochwertig und andererseits verständlich und gut strukturiert sind.\n\nAus diesem Grund habe ich mich dazu entschlossen, selbst strukturierte und praxisorientierte Kurse zu erstellen.\n\nDa ich sowohl für einfache Anwender als auch für Datenspezialisten Einweisungen in Power BI und anderen Tools gebe, bin ich einerseits technischer Spezialist, habe aber andererseits auch ein gutes Gefühl für die, die nicht die reinen Datenspezialisten sind.\n\nMir zu überlegen, wie man das Wissen wirklich sinnvoll und verständlich vermitteln kann, ist das, was mir dabei Freude macht.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS AI Business Strategist | AIB-C01 | Full Exam Prep suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 7 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AWS AI Business Strategist | AIB-C01 | Full Exam Prep is a all level AWS course from Nikolai Schuler on Udemy. It runs about 5.5 hours, and holds 4.5★ from 7 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "Practice Exams | AWS Certified Solutions Architect Associate",
     "slug": "practice-exams-aws-certified-solutions-architect-associate",
     "provider": "Udemy",
