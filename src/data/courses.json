@@ -1,5 +1,344 @@
 [
   {
+    "title": "Forward Deployed Engineer",
+    "slug": "forward-deployed-engineer",
+    "provider": "Udemy",
+    "category": "Artificial Intelligence (AI)",
+    "categorySlug": "artificial-intelligence-ai",
+    "instructor": "JayTech AI Academy",
+    "instructorSlug": "jaytech-ai-academy",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/327135129_b562_2.jpg",
+    "rating": 4.3,
+    "reviews": 187,
+    "level": "All Level",
+    "duration": "8.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Learn customer discovery, APIs, AI agents, system integration, and real-world Forward Deployed Engineer",
+    "image": "https://img-c.udemycdn.com/course/480x270/7359969_b2ba.jpg",
+    "url": "https://trk.udemy.com/OY7XRQ",
+    "language": "English",
+    "certificate": true,
+    "students": 3788,
+    "sections": 8,
+    "lectures": 40,
+    "access": "Akses",
+    "requirements": "Learners should have basic familiarity with one or more of the following: Software development APIs Databases Cloud computing Technical product implementation Basic programming concepts Advanced programming expertise is not required for every section.",
+    "learn": [
+      "Conduct structured customer and stakeholder discovery.",
+      "Translate business problems into technical requirements.",
+      "Design technical architectures for complex customer environments.",
+      "AI application development and deployment",
+      "Python programming and API integration",
+      "AI workflow automation"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 7,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 6,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 6,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 5,
+        "duration": "1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 5,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 7,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 4,
+        "duration": "1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "JayTech AI is a learning and community platform designed to help Students, professionals, entrepreneurs, and creators master artificial intelligence in a practical and profitable way.\n\nWe focus on real-world AI skills. Not theory only. Members learn how to use AI for automation, consulting, business growth, content creation, and career advancement. Our programs are built for people who want clarity, confidence, and results with AI.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Forward Deployed Engineer suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.3★ average from 187 students, our Udemy course reviews put it above most Artificial Intelligence (AI) alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Forward Deployed Engineer is a all level Artificial Intelligence (AI) course from JayTech AI Academy on Udemy. It runs about 8.5 hours, and holds 4.3★ from 187 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Artificial Intelligence (AI)",
+    "skipIf": "You already work professionally in Artificial Intelligence (AI) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Forward Deployed Engineer (FDE) Concepts Masterclass",
+    "slug": "forward-deployed-engineer-fde-concepts-masterclass",
+    "provider": "Udemy",
+    "category": "ML Model Deployment",
+    "categorySlug": "ml-model-deployment",
+    "instructor": "StudyEasy Organization",
+    "instructorSlug": "studyeasy-organization",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/15843944_2e5c_7.jpg",
+    "rating": 4.6,
+    "reviews": 21309,
+    "level": "All Level",
+    "duration": "5.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Pass FDE interviews: customer discovery, secure AI deployment, RAG and agents, debugging, ROI and AI role plays",
+    "image": "https://img-c.udemycdn.com/course/480x270/7418945_1e1c_2.jpg",
+    "url": "https://trk.udemy.com/Gb76Ar",
+    "language": "English",
+    "certificate": true,
+    "students": 247095,
+    "sections": 10,
+    "lectures": 48,
+    "access": "Akses",
+    "requirements": "Basic software engineering experience. The course is concept-first, so you will not need to write code A general idea of what an LLM, RAG and an API are; every idea is explained from first principles with real use cases No paid tools are needed. A microphone is useful for the AI role plays Willingness to answer interview questions out loud before checking the model answer",
+    "learn": [
+      "Explain what a forward deployed engineer does and how FDE interviews differ from AI engineer and ML engineer loops",
+      "Run a customer discovery call: outcome, data owner, hosting limits, success metric and a thin slice with a named owner",
+      "Deploy AI into regulated customers: no-egress banks, private VPC or on-premises, SSO, CRM, audit trails and data residency",
+      "Secure agents at the customer: read-only access, approval for writes, tenant isolation and defences against prompt injection",
+      "Explain the depth an FDE needs: RAG with citations, scanned PDF tables, agent vs harness, idempotent tools and fallbacks",
+      "Debug AI at the customer with traces, cost guards, data contracts and progressive rollout when a pilot fails in production",
+      "Prove value with evals, golden datasets, KPIs, baselines, control groups, adoption and an honest ROI story",
+      "Communicate risk to executives, negotiate an honest SLO and hand over with runbooks, a support model and exit criteria",
+      "Rehearse with six AI role plays, a scored mock interview and section quizzes so you can answer clearly under pressure"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 8,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 6,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 7,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 7,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 6,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 8,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 6,
+        "duration": "0.8h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "We are a team of dedicated professionals committed to delivering high-quality, accessible courses for students around the globe. Our process involves rigorous research and strategic planning to create content that is both engaging and easy to understand.\n\nWe prioritize continuous improvement by actively incorporating user feedback into our quality analysis. This ensures that our courses meet the highest standards of clarity and educational value.\n\nAs expert content creators and dynamic presenters, we strive to make learning a transformative experience.\n\nWe are StudyEasy Organization!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Forward Deployed Engineer (FDE) Concepts Masterclass suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 21,309 students, our Udemy course reviews put it above most ML Model Deployment alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Forward Deployed Engineer (FDE) Concepts Masterclass is a all level ML Model Deployment course from StudyEasy Organization on Udemy. It runs about 5.5 hours, and holds 4.6★ from 21,309 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through ML Model Deployment",
+    "skipIf": "You already work professionally in ML Model Deployment and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Forward Deployed Engineer: From Full-Stack to FDE",
+    "slug": "forward-deployed-engineer-from-full-stack-to-fde",
+    "provider": "Udemy",
+    "category": "Software Engineering",
+    "categorySlug": "software-engineering",
+    "instructor": "Yash Shah",
+    "instructorSlug": "yash-shah",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/68254542_d58c.jpg",
+    "rating": 4.6,
+    "reviews": 10,
+    "level": "All Level",
+    "duration": "4.5 hours",
+    "updated": "12/2026",
+    "description": "Go from full-stack developer to Forward Deployed Engineer: discovery, prototyping, integration, deployment & impact",
+    "image": "https://img-c.udemycdn.com/course/480x270/7406227_e940.jpg",
+    "url": "https://trk.udemy.com/xJYxAR",
+    "language": "English",
+    "certificate": true,
+    "students": 30,
+    "sections": 12,
+    "lectures": 103,
+    "access": "Akses",
+    "requirements": "Comfort building full-stack or backend apps (an API, a database, basic deployment) Basic Python familiarity for the coding labs (examples use Python and FastAPI) Comfort with the command line and Git No prior customer-facing or consulting experience needed — we build that from scratch",
+    "learn": [
+      "Run a technical discovery session and uncover the real problem behind the stated one",
+      "Map stakeholders and build the trust that makes a deployment succeed",
+      "Scope a sharp pilot and write a one-page statement of work with real non-goals",
+      "Rapidly prototype and demo working software in a customer's environment",
+      "Integrate with messy real-world systems, legacy data, and APIs you don't control",
+      "Deploy into enterprise environments with containers, config, secrets, and security",
+      "Add observability, write runbooks, and hand off so the solution survives without you",
+      "Demo your work and quantify its business impact in dollars and time",
+      "Scale yourself with reusable accelerators and engagement templates",
+      "Handle advanced cases: failing deployments, data migration, event-driven integration, and tracing"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 11,
+        "duration": "0.5h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 13,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 18,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 14,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 15,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 14,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 18,
+        "duration": "0.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I’m Yash, an AI and software Solutions architect , where I build real AI systems and train developers to do the same. Over 4 years I’ve shipped production LLM applications and mentored hundreds of engineers, and I’ve seen first-hand how big the gap is between an impressive agent demo and one that survives real users.\n\nThat’s exactly why I teach from first principles: no black-box frameworks, just the skills that stay true as models change. My style is hands-on, practical, and straight-talking — if you can write Python, I’ll help you build, measure, and ship production AI agents you’re genuinely proud of. Let’s build something real.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Forward Deployed Engineer: From Full-Stack to FDE suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 10 students, our Udemy course reviews put it above most Software Engineering alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Forward Deployed Engineer: From Full-Stack to FDE is a all level Software Engineering course from Yash Shah on Udemy. It runs about 4.5 hours, and holds 4.6★ from 10 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Software Engineering",
+    "skipIf": "You already work professionally in Software Engineering and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "AWS AI Business Strategist (AIB-C01) | 5 Practice Exams",
     "slug": "aws-ai-business-strategist-aib-c01-5-practice-exams",
     "provider": "Udemy",
