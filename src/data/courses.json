@@ -1,5 +1,317 @@
 [
   {
+    "title": "AWS Certified AI Business Strategist",
+    "slug": "aws-certified-ai-business-strategist",
+    "provider": "Udemy",
+    "category": "Generative AI (GenAI)",
+    "categorySlug": "generative-ai-genai",
+    "instructor": "Enrique Aguilar Martinez",
+    "instructorSlug": "enrique-aguilar-martinez",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/292244107_7aa3_2.jpg",
+    "rating": 4.9,
+    "reviews": 35,
+    "level": "All Level",
+    "duration": "3 practice",
+    "updated": "12/2026",
+    "description": "Master AI strategy, governance, fundamentals, and transformation for the AWS AIB-C01 certification",
+    "image": "https://img-c.udemycdn.com/course/480x270/7331585_e0fa.jpg",
+    "url": "https://trk.udemy.com/6k4GEV",
+    "language": "English",
+    "certificate": true,
+    "students": 44,
+    "access": "Akses",
+    "learn": [
+      "Master AI fundamentals—distinguishing between ML, GenAI, and agents—and apply techniques such as RAG and fine-tuning to solve business problems.",
+      "Design business-aligned AI strategies, evaluating build, buy, or partner options, and measure ROI and KPIs to demonstrate value.",
+      "Establish AI governance structures, apply responsible AI principles, and manage risks related to security, bias, and regulatory compliance.",
+      "Lead organizational transformation by assessing data readiness, managing cultural change, and scaling pilot projects to production."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 7,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 7,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 6,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 5,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 6,
+        "duration": "1.8h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I am an AWS Cloud Architect with a passion for DevOps, Generative AI, and AI Business Strategy. With over six certifications across Azure and AWS, I focus on helping professionals and organizations translate AI capabilities into real-world business results. I apply my industry experience to teaching—a field I have been in for more than four years—and find great satisfaction in the many students I have helped graduate and certify.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.9★ average from 35 students, our Udemy course reviews put it above most Generative AI (GenAI) alternatives."
+      }
+    ],
+    "sections": 5,
+    "lectures": 31,
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist is a all level Generative AI (GenAI) course from Enrique Aguilar Martinez on Udemy. It runs about 3 practice, and holds 4.9★ from 35 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Generative AI (GenAI)",
+    "skipIf": "You already work professionally in Generative AI (GenAI) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified AI Business Strategist AIB-C01",
+    "slug": "aws-certified-ai-business-strategist-aib-c01",
+    "provider": "Udemy",
+    "category": "IT Certifications",
+    "categorySlug": "it-certifications",
+    "instructor": "Amandeep Sawhney | HawkEye Data",
+    "instructorSlug": "amandeep-sawhney-hawkeye-data",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/21150568_67dd.jpg",
+    "rating": 4.5,
+    "reviews": 26476,
+    "level": "All Level",
+    "duration": "5 practice",
+    "updated": "12/2026",
+    "description": "[Study PDF Included] Pass the AWS Certified AI Business Strategist AIB-C01 exam with 5 practice tests & explanations",
+    "image": "https://img-c.udemycdn.com/course/480x270/7337589_bad1_3.jpg",
+    "url": "https://trk.udemy.com/xJ1n2R",
+    "language": "English",
+    "certificate": true,
+    "students": 189104,
+    "access": "Akses",
+    "learn": [
+      "Assess your readiness for the AWS Certified AI Business Strategist (AIB-C01) exam through realistic, exam-style business scenarios",
+      "Evaluate AI opportunities using strategic alignment, feasibility, business value, ROI, costs, risks and measurable success criteria",
+      "Apply responsible AI principles across governance, privacy, security, fairness, transparency, accountability and human oversight",
+      "Assess organizational AI readiness and plan effective workforce development, stakeholder alignment and change management",
+      "Distinguish AI, machine learning, generative AI and agentic AI capabilities, limitations and suitable business applications",
+      "Evaluate AWS AI services and adoption approaches from a business strategy perspective without requiring coding or implementation experience"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 6,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 4,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 8,
+        "duration": "2.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 6,
+        "duration": "1.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 4,
+        "duration": "1.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Amandeep is a data scientist with a keen desire to share his knowledge with others. He is famous amongst his students for making complex topics simple to understand. Having cleared many certifications, he has made it his goal to help all others trying to clear them. Apart from teaching and learning new skills, he loves to play chess and travel.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist AIB-C01 suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 26,476 students, our Udemy course reviews put it above most IT Certifications alternatives."
+      }
+    ],
+    "sections": 5,
+    "lectures": 28,
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist AIB-C01 is a all level IT Certifications course from Amandeep Sawhney | HawkEye Data on Udemy. It runs about 5 practice, and holds 4.5★ from 26,476 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through IT Certifications",
+    "skipIf": "You already work professionally in IT Certifications and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified AI Business Strategist (AIB-C01): Full Course",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-full-course",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Rafał Podraza",
+    "instructorSlug": "rafa-podraza",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/37633654_b59a_8.jpg",
+    "rating": 4.6,
+    "reviews": 18026,
+    "level": "All Level",
+    "duration": "5 hours",
+    "updated": "12/2026",
+    "description": "Master AI strategy, ROI, AWS Bedrock, responsible AI, governance, and enterprise AI transformation.",
+    "image": "https://img-c.udemycdn.com/course/480x270/7376955_8269_3.jpg",
+    "url": "https://trk.udemy.com/X4J113",
+    "language": "English",
+    "certificate": true,
+    "students": 75209,
+    "sections": 10,
+    "lectures": 63,
+    "requirements": "No prior AI experience required. No programming skills needed. Basic business knowledge is helpful. A willingness to learn AI strategy and business applications.",
+    "learn": [
+      "Understand AI and Generative AI.",
+      "Explore AWS AI services.",
+      "Develop AI business strategies.",
+      "Identify valuable AI use cases.",
+      "Measure AI ROI and business value.",
+      "Understand AI costs.",
+      "Apply Responsible AI principles.",
+      "Manage AI risks and governance.",
+      "Assess organizational AI readiness.",
+      "Plan enterprise AI transformation."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 9,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 7,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 7,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 10,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 9,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 11,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 10,
+        "duration": "0.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I am a QA Engineer, Udemy Instructor Partner, content creator, and book author with professional experience in software testing, test automation, quality assurance, and modern IT technologies.\n\nSince 2021, I have published over 70 online courses, generating more than 85,000 enrollments and reaching over 70,000 students worldwide. Several of my courses have achieved bestseller status on Udemy.\n\nMy courses cover a wide range of topics, including software testing, test automation, artificial intelligence, ChatGPT, GitHub Copilot, DevOps, cloud technologies, programming, project management, and risk management.\n\nI focus on practical knowledge that learners can immediately apply in their daily work. My courses include real-world examples, demonstrations, hands-on exercises, and scenarios inspired by challenges encountered in professional IT projects.\n\nMy goal is to make complex topics simple and easy to understand while helping learners develop practical skills and advance their careers.\n\nJoin one of my courses and start learning by doing!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist (AIB-C01): Full Course suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 18,026 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "access": "Lifetime access",
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist (AIB-C01): Full Course is a all level AWS course from Rafał Podraza on Udemy. It runs about 5 hours, and holds 4.6★ from 18,026 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "Forward Deployed Engineer",
     "slug": "forward-deployed-engineer",
     "provider": "Udemy",
