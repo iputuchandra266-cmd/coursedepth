@@ -1,5 +1,328 @@
 [
   {
+    "title": "AWS Certified Developer Associate (DVA-C03) Exam Prep Course",
+    "slug": "aws-certified-developer-associate-dva-c03-exam-prep-course",
+    "provider": "Udemy",
+    "category": "IT & Software, IT Certifications, AWS Certified Developer - Associate",
+    "categorySlug": "it-software-it-certifications-aws-certified-developer-associate",
+    "instructor": "Maruchin Tech",
+    "instructorSlug": "maruchin-tech",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/119129290_2efe_4.jpg",
+    "rating": 4.5,
+    "reviews": 13958,
+    "level": "All Level",
+    "duration": "20 hours",
+    "updated": "12/2026",
+    "description": "[2026 NEW!!]Pass the AWS Certified Developer Associate (DVA-C03) exam. Master Lambda, DynamoDB, API Gateway, and CI/CD.",
+    "image": "https://img-c.udemycdn.com/course/480x270/6924069_92ab.jpg",
+    "url": "https://trk.udemy.com/JkDV1r",
+    "language": "English",
+    "certificate": true,
+    "students": 89701,
+    "sections": 14,
+    "lectures": 206,
+    "access": "Akses",
+    "requirements": "A basic understanding of core AWS services (e.g., EC2, S3, IAM). AWS Certified Cloud Practitioner knowledge is recommended but not required. At least one year of hands-on experience with a high-level programming language (e.g., Python, Node.js, Java, or C#). Familiarity with basic JSON, YAML, and command-line (CLI) operations. An AWS account (Free Tier is sufficient) to follow along with the hands-on labs.",
+    "learn": [
+      "Successfully pass the AWS Certified Developer - Associate (DVA-C02) certification exam.",
+      "Build, deploy, and debug modern serverless applications using AWS Lambda, API Gateway, and AWS SAM.",
+      "Design, manage, and query high-performance NoSQL databases using Amazon DynamoDB.",
+      "Automate your development lifecycle with CI/CD pipelines using AWS CodePipeline, CodeBuild, and CodeDeploy.",
+      "Secure your applications using IAM, Amazon Cognito, and AWS KMS.",
+      "Monitor, trace, and troubleshoot applications effectively using CloudWatch and AWS X-Ray."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 33,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 28,
+        "duration": "2.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 30,
+        "duration": "2.9h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 37,
+        "duration": "3.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 29,
+        "duration": "2.8h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 27,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 22,
+        "duration": "2.2h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "【略歴】\n\n製造業出身のクラウド講師です。AWS・Azure・Google Cloud・Databricksの認定試験対策と、SCM（サプライチェーン）システムをクラウドで構築する実践講座を提供しています。80以上のコースと演習テストを、のべ13万人以上の方に受講いただいています。\n\n新卒で日産自動車に入社後、物流、SCM関連のシステムを担当した後、アクセンチュアとNTTデータでITコンサルタント・システムエンジニアとして、製造・物流業向けのSCM・ERPシステムの開発に携わりました。現在は独立し、EdTech事業を運営しています。\n\nAWS認定資格 全冠（2025年時点）\n\n\n\n【About me】\n\nI'm Maruchin Tech, a cloud instructor who came to IT from the factory floor. I teach certification prep for AWS, Azure and Google Cloud, and hands-on courses on building supply chain (SCM) systems in the cloud. More than 130,000 students have taken my 80+ courses.\n\nI worked in logistics, production engineering and procurement at the Renault-Nissan-Mitsubishi Alliance, then built SCM and ERP systems for manufacturing and logistics clients as an IT consultant and systems engineer at Accenture and NTT Data. I now run my own EdTech company, Populus Tech and Education Company.\n\nAll AWS certifications held (as of 2025)\n\n\n\n※このアカウントでは日本語と英語のコースを提供しています。英語コースのみのアカウントは、右のウェブサイトのリンクからご覧ください。\n\nThis account offers courses in both Japanese and English. For my English-only account, please click the website link on the right.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified Developer Associate (DVA-C03) Exam Prep Course suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 13,958 students, our Udemy course reviews put it above most IT & Software, IT Certifications, AWS Certified Developer - Associate alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AWS Certified Developer Associate (DVA-C03) Exam Prep Course is a all level IT & Software, IT Certifications, AWS Certified Developer - Associate course from Maruchin Tech on Udemy. It runs about 20 hours, and holds 4.5★ from 13,958 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through IT & Software, IT Certifications, AWS Certified Developer - Associate",
+    "skipIf": "You already work professionally in IT & Software, IT Certifications, AWS Certified Developer - Associate and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "[Practice Exams] AWS Certified Developer Associate DVA-C03",
+    "slug": "practice-exams-aws-certified-developer-associate-dva-c03",
+    "provider": "Udemy",
+    "category": "IT & Software,  IT Certifications, AWS",
+    "categorySlug": "it-software-it-certifications-aws",
+    "instructor": "Marlon Anesi",
+    "instructorSlug": "marlon-anesi",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/30991940_9b49_5.jpg",
+    "rating": 4.8,
+    "reviews": 3958,
+    "level": "All Level",
+    "updated": "12/2026",
+    "description": "Updated for DVA-C03: 6 Full Exams, 390 Questions, Detailed Explanations, Key Tips, Diagrams and Tables!",
+    "image": "https://img-c.udemycdn.com/course/480x270/7294323_ff9d_7.jpg",
+    "url": "https://trk.udemy.com/L09mVo",
+    "language": "English",
+    "certificate": true,
+    "students": 27162,
+    "access": "Akses",
+    "learn": [
+      "Cover all 4 DVA-C03 domains with 390 scenario questions, each with a diagram or comparison table",
+      "Understand the core developer services on the exam, from Lambda and DynamoDB to API Gateway, CodePipeline and ECS",
+      "Learn why each wrong answer fails, not just why the right one wins, with reasoning grounded in AWS documentation",
+      "Apply the right deployment strategy, security control or troubleshooting approach to real AWS engineering scenarios",
+      "Apply the right deployment strategy, security control or troubleshooting approach to real AWS engineering scenarios",
+      "Deploy container images with Amazon ECR, Amazon ECS and Amazon EKS, and share objects with presigned URLs",
+      "Spot the key terms that point to the right answer and eliminate distractors with confidence"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 6,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 5,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "1.6h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 5,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 5,
+        "duration": "1.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Sou Arquiteto de Soluções e Instrutor Parceiro da Udemy, com mais de 12 anos em desenvolvimento de software e arquitetura, atuando em projetos de grande escala com foco em AWS, Azure, GCP, IA Generativa e arquitetura cloud native.\n\nNa Udemy, já alcancei mais de 27 mil alunos, com média de 4,8 estrelas em quase 4 mil avaliações, resultado de uma metodologia criada por quem vive a tecnologia no dia a dia corporativo, não só na teoria.\n\nI'm a Brazilian Solutions Architect and Udemy Instructor Partner with over 12 years of experience in software development and architecture, working on large-scale projects focused on AWS, Azure, GCP, Generative AI and cloud-native architecture.\n\nOn Udemy, I've reached over 27,000 students, with a 4.8 average rating across nearly 4,000 reviews, the result of a methodology built by someone who works with the technology every day, not just in theory.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is [Practice Exams] AWS Certified Developer Associate DVA-C03 suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.8★ average from 3,958 students, our Udemy course reviews put it above most IT & Software,  IT Certifications, AWS alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 26,
+    "moneyBack": true,
+    "summary": "[Practice Exams] AWS Certified Developer Associate DVA-C03 is a all level IT & Software,  IT Certifications, AWS course from Marlon Anesi on Udemy. It runs about 8h, and holds 4.8★ from 3,958 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through IT & Software,  IT Certifications, AWS",
+    "skipIf": "You already work professionally in IT & Software,  IT Certifications, AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified Developer Associate - AWS Certification",
+    "slug": "aws-certified-developer-associate-aws-certification",
+    "provider": "Udemy",
+    "category": "IT & Software IT Certifications AWS Certified Developer - Associate",
+    "categorySlug": "it-software-it-certifications-aws-certified-developer-associate",
+    "instructor": "in28Minutes Official",
+    "instructorSlug": "in28minutes-official",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/96750544_8477.jpg",
+    "rating": 4.6,
+    "reviews": 172262,
+    "level": "All Level",
+    "duration": "35.5 hours",
+    "updated": "12/2026",
+    "description": "AWS Certified Developer Associate - AWS Certification. Achieve the AWS Developer Certification in in28minutes way!",
+    "image": "https://img-c.udemycdn.com/course/480x270/3594850_c2d3.jpg",
+    "url": "https://trk.udemy.com/2R45DM",
+    "language": "English",
+    "certificate": true,
+    "students": 52463,
+    "sections": 42,
+    "lectures": 552,
+    "requirements": "You have an attitude to learn while having fun :) Zero Knowledge of AWS is expected You would need a valid debit or credit card to create your AWS account",
+    "learn": [
+      "Become AWS Certified",
+      "Learn AWS Fundamentals",
+      "PASS the AWS Certified Developer Associate Exam",
+      "PRACTICE TEST - AWS Certified Developer Associate Exam",
+      "FREE Downloadable PDF with 650+ SLIDES",
+      "VIDEO Quizzes with EXAM SCENARIOs",
+      "Focus on understanding Cloud. AWS becomes easy to learn",
+      "Focus on Real World Cloud Architecture(s) - Microservices and Serverless"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 67,
+        "duration": "4.3h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 71,
+        "duration": "4.5h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 73,
+        "duration": "4.7h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 85,
+        "duration": "5.4h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 103,
+        "duration": "6.6h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 69,
+        "duration": "4.4h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 84,
+        "duration": "5.6h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Ranga Karanam, the founder of in28minutes, has 2 decades of experience with technology - architecture, design, and programming.  We are helping learners take their first steps into modern cloud native technology and gain expertise on AWS, Azure, Google Cloud, Docker, Kubernetes amongst others.\n\nOur happiest moments are when learners tag us on LinkedIn or reach out to us with their stories of getting their first job, getting a promotion, or a big raise.\n\n----------------------\n\nRanga is multi-cloud certified -  Google Cloud Certified Professional Cloud Architect, Google Cloud Certified Associate Cloud Engineer, AWS Certified Cloud Practitioner,  Azure Fundamentals Certified AZ-900, DP-900 and AI-900.\n\nOur courses are focused on Cloud Certifications (AWS, Azure, Google Cloud Platform - GCP), DevOps, Full Stack (  React, Angular ), Serverless, Programming, and Microservice Development with Java and Spring Boot.\n\nOur Top Courses include:\n\n1) Master Microservices with Spring Boot and Spring Cloud\n\n2) Java Programming for Complete Beginners\n\n3) Google Cloud Certification - Associate Cloud Engineer - 2021\n\n4) DevOps For Beginners - Docker, Kubernetes, and Azure DevOps\n\n5) Spring Framework Master Class - Java Spring the Modern Way\n\n6) Master Java Web Services and RESTful API with Spring Boot\n\n7) Go Serverless with AWS Lambda and Azure Functions\n\nWe have courses focused on Java Frameworks ( Spring, Spring Boot, Spring MVC,  Hibernate ).\n\n[LEARNING PATHS 00 to 06 for DevOps, Full Stack, Cloud,  Spring Boot and Java in the FAQ below]\n\nWe use Problem-Solution based Step-By-Step Hands-on Approach With Practical, Real-World Application Examples.\n\nWe have a wide range of courses focused on Spring Boot -  Creating APIs and Microservices, Deploying to Cloud ( AWS, Azure, Docker, Kubernetes, Azure ), and Integrating with Full Stack Front end frameworks ( React & Angular ).\n\n\n\n[LEARNING PATHS]\n\n\n\n[LEARNING PATH 00] - DevOps \n\nMaster DevOps with Docker, Kubernetes and Azure DevOps\n\n\n\n[LEARNING PATH 01] - Spring and Spring Boot Web Applications & API Developer\n\nSpring Framework Master Class - Learn Spring the Modern Way!\n\nLearn Spring Boot in 100 Steps - Beginner to Expert\n\nMaster Java Web Services and RESTful API with Spring Boot\n\nMaster Hibernate and JPA with Spring Boot in 100 Steps\n\nMaster Java Unit Testing with Spring Boot & Mockito\n\n\n\n[LEARNING PATH 02] - Full Stack Developer with Spring Boot, React and Angular\n\nGo Java Full Stack with Spring Boot and React\n\nGo Java Full Stack with Spring Boot and Angular\n\n\n\n[LEARNING PATH 03] - Cloud Microservices with Spring Boot, Docker & Kubernetes\n\nMaster Microservices with Spring Boot and Spring Cloud\n\nMaster Docker with Java - DevOps for Spring Microservices\n\nMaster Kubernetes with Docker on Google Cloud, AWS & Azure\n\n\n\n[LEARNING PATH 04] - Cloud Developer with Spring Boot, AWS, Azure, and PCF\n\nLearn AWS - Deploy Java Spring Boot to AWS Elastic Beanstalk\n\nMaster Azure Web Apps - Take Java Spring Boot Apps to Azure\n\nMaster Pivotal Cloud Foundry with Spring Boot Microservices\n\n\n\n[LEARNING PATH 05] - Learn AWS with Microservices, Docker, and Kubernetes\n\nLearn AWS - Deploy Java Spring Boot to AWS Elastic Beanstalk\n\nMaster AWS Fargate & ECS with Java Spring Boot Microservices\n\nMaster Kubernetes with Docker on Google Cloud, AWS & Azure\n\n\n\n[LEARNING PATH 06] - GET AWS CERTIFIED\n\nAWS Certified Cloud Practitioner - Step By Step\n\nAWS Certified Developer Associate  - Step By Step\n\nAWS Certified Solutions Architect Associate - Step By Step\n\n\n\n[OUR BELIEFS]\n\nBest Courses are interactive and fun.\n\nFoundations for building high-quality applications are best laid down while learning.\n\n\n\n[OUR APPROACH]\n\nWe use the 80-20 Rule. We discuss 20% of things used 80% of the time in depth. We touch upon other things briefly equipping you with enough knowledge to find out more on your own.\n\nProblem Solution based Step by Step Hands-on Learning.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified Developer Associate - AWS Certification suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 172,262 students, our Udemy course reviews put it above most IT & Software IT Certifications AWS Certified Developer - Associate alternatives."
+      }
+    ],
+    "access": "Lifetime access",
+    "moneyBack": true,
+    "summary": "AWS Certified Developer Associate - AWS Certification is a all level IT & Software IT Certifications AWS Certified Developer - Associate course from in28Minutes Official on Udemy. It runs about 35.5 hours, and holds 4.6★ from 172,262 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through IT & Software IT Certifications AWS Certified Developer - Associate",
+    "skipIf": "You already work professionally in IT & Software IT Certifications AWS Certified Developer - Associate and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "AWS Certified AI Business Strategist",
     "slug": "aws-certified-ai-business-strategist",
     "provider": "Udemy",
