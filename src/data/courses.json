@@ -1,5 +1,331 @@
 [
   {
+    "title": "AWS Certified AI Business Strategist AIB-C01 Practice Exams",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-practice",
+    "provider": "Udemy",
+    "category": "IT Certifications",
+    "categorySlug": "it-certifications",
+    "instructor": "cloud Archit",
+    "instructorSlug": "cloud-archit",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/344187663_dc50_2.jpg",
+    "rating": 5,
+    "reviews": 10,
+    "level": "All Level",
+    "updated": "12/2026",
+    "description": "6 full AIB-C01 practice exams: 510 scenarios across industries, a diagram each, and why every option wins or fails",
+    "image": "https://img-c.udemycdn.com/course/480x270/7343831_978f.jpg",
+    "url": "https://trk.udemy.com/NGjmrb",
+    "language": "English",
+    "certificate": true,
+    "students": 44,
+    "access": "Akses",
+    "learn": [
+      "Answer AIB-C01 scenario questions with confidence across all four exam domains, using six full 85-question timed practice exams",
+      "Explain core AI, machine learning and generative AI concepts in business terms, and choose when ML, GenAI, rules or no AI fits best",
+      "Decide when prompt engineering, retrieval-augmented generation (RAG) or fine-tuning best fits a business need, within token limits",
+      "Build and prioritize AI strategies and business cases with KPIs, baselines, ROI and cost controls, and decide to build, buy or partner",
+      "Position AI initiatives for competitive advantage and business model transformation, not only for efficiency gains",
+      "Apply responsible AI, governance and compliance in practice: risk tiers, fairness, privacy, human oversight and risk mitigation",
+      "Assess AI readiness and maturity across people, processes, technology and governance, including data and infrastructure foundations",
+      "Lead AI adoption through sponsorship, change management and workforce upskilling, and scale AI from pilots to enterprise-wide use",
+      "Spot the tempting wrong answers in AWS exam questions and explain why each one fails"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 6,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 5,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 8,
+        "duration": "2.1h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 6,
+        "duration": "1.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 6,
+        "duration": "1.4h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I'm the person behind cloud Archit. I have worked in IT for more than two decades, across delivery, architecture and consulting, from legacy systems to modern cloud platforms. I have held AWS certifications since 2016, including AWS Certified Solutions Architect - Professional, which I passed back when few people held it.\n\nThose years taught me that technology rarely decides whether a project succeeds. Judgment does: picking the right problem, measuring what matters and bringing people along with the change. That is what I build my practice exams around. Every question is a realistic scenario, every answer option is explained, and every explanation points to the official documentation behind it. I remember how stressful certification prep can be when practice questions feel nothing like the real exam, so I write mine to feel like exam day.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist AIB-C01 Practice Exams suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 5★ average from 10 students, our Udemy course reviews put it above most IT Certifications alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 31,
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist AIB-C01 Practice Exams is a all level IT Certifications course from cloud Archit on Udemy. It runs about 8h, and holds 5★ from 10 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through IT Certifications",
+    "skipIf": "You already work professionally in IT Certifications and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "Ultimate AWS Certified Generative AI Developer Professional",
+    "slug": "ultimate-aws-certified-generative-ai-developer-professional",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Frank Kane",
+    "instructorSlug": "frank-kane",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/13148312_b29e_5.jpg",
+    "rating": 4.5,
+    "reviews": 207871,
+    "level": "All Level",
+    "duration": "25 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Hands-on GenAI development on AWS with Bedrock, SageMaker, and Flows - includes 2 complete 75-question practice exams",
+    "image": "https://img-c.udemycdn.com/course/480x270/6928347_3fe3.jpg",
+    "url": "https://trk.udemy.com/MKrW7n",
+    "language": "English",
+    "certificate": true,
+    "students": 1328082,
+    "sections": 21,
+    "lectures": 312,
+    "access": "Akses",
+    "requirements": "Basic AWS knowledge is recommended. You should be comfortable with core AWS services such as IAM, S3, Lambda, and VPCs. Familiarity with cloud or software development concepts (APIs, JSON, serverless workflows) will help you move faster through hands-on sections. Some exposure to AI or machine learning is useful, but no deep ML, data science, or model-training background is required—we cover all generative AI concepts from the ground up. An AWS account is needed to complete the hands-on labs. Free-tier usage is sufficient for most exercises. A computer and stable internet connection are required to follow along with the video lessons and practical activities. No prior AWS certification is required, but experience with associate-level AWS material will make the Professional exam topics more approachable.",
+    "learn": [
+      "Master the skills required to pass the AWS Generative AI Developer Professional certification exam.",
+      "Build production-ready generative AI apps on AWS using Bedrock, SageMaker, and serverless tools.",
+      "Design and optimize RAG pipelines with embeddings, vector databases, and retrieval tuning.",
+      "Create agentic AI workflows using Bedrock Agents, Flows, tools, and multi-agent patterns.",
+      "Evaluate and improve model quality with Bedrock Evaluations, grounding checks, and safety controls.",
+      "Automate and scale GenAI systems with Step Functions, Lambda, CI/CD, and AWS best practices."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 39,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 37,
+        "duration": "2.9h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 48,
+        "duration": "3.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 51,
+        "duration": "4.1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 45,
+        "duration": "3.6h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 53,
+        "duration": "4.2h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 39,
+        "duration": "3.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "I'm Frank Kane, a former senior manager at Amazon and IMDb, and the founder of Sundog Education. I've helped over a million students worldwide learn AI, machine learning, AWS, and other valuable technical skills.\n\nWant to go beyond watching courses and start building real AI systems? I also host the AI Engineering Guild, a community where developers work on monthly AI projects, collaborate with their peers, and join me for live discussions about AI engineering, emerging technologies, and career development.\n\nAfter nine years at Amazon and IMDb, where I led engineering teams and helped shape technologies backed by 26 issued patents, I founded Sundog Education to make complex technical topics accessible to everyone.\n\nOur teaching style is to simplify complex concepts - once you cut through all the notation and jargon, most of AI and machine learning is pretty easy to understand. We make these advanced topics accessible to anyone with a modest technical background, always using plain English and examples to drive it home. We make learning easy, hands-on, and fun.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Ultimate AWS Certified Generative AI Developer Professional suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 207,871 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Ultimate AWS Certified Generative AI Developer Professional is a all level AWS course from Frank Kane on Udemy. It runs about 25 hours, and holds 4.5★ from 207,871 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "AWS Certified AI Business Strategist (AIB-C01) Exam Prep",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-exam-prep",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Matheus Stangherlin",
+    "instructorSlug": "matheus-stangherlin",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/106377788_e119_11.jpg",
+    "rating": 4.4,
+    "reviews": 21778,
+    "level": "All Level",
+    "duration": "7.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Prepare for AIB-C01 with Generative AI, Amazon Bedrock, AI Strategy, ROI, Responsible AI, Governance and Business Cases",
+    "image": "https://img-c.udemycdn.com/course/480x270/7371537_2fb7.jpg",
+    "url": "https://trk.udemy.com/1G4VxD",
+    "language": "English",
+    "certificate": true,
+    "students": 89765,
+    "sections": 6,
+    "lectures": 39,
+    "access": "Akses",
+    "requirements": "No prior artificial intelligence, machine learning, programming, or AWS certification experience is required. A basic understanding of business operations and organizational decision-making is helpful but not mandatory. A computer with internet access and Microsoft Excel or Google Sheets for practical business exercises. An AWS account is optional for following selected hands-on demonstrations. No paid AWS services are required to follow the core lessons.",
+    "learn": [
+      "Prepare for the AWS Certified AI Business Strategist (AIB-C01) certification exam through structured learning and scenario-based questions.",
+      "Understand Artificial Intelligence, Machine Learning, Generative AI, foundation models, LLMs, and AI agents.",
+      "Evaluate Amazon Bedrock, Amazon SageMaker AI, Amazon Quick, and AWS AI services for business applications.",
+      "Apply prompt engineering, RAG, fine-tuning, and model adaptation concepts to enterprise AI use cases.",
+      "Identify, evaluate, and prioritize high-impact AI opportunities aligned with organizational objectives.",
+      "Develop enterprise AI strategies, evaluate vendors, and make informed build vs. buy vs. partner decisions.",
+      "Calculate AI ROI, Total Cost of Ownership (TCO), payback periods, and expected financial benefits.",
+      "Define business KPIs, establish performance baselines, and measure AI-driven productivity improvements.",
+      "Use AWS Pricing Calculator, AWS Cost Explorer, and AWS Budgets to evaluate AI costs and investment decisions.",
+      "Apply Responsible AI principles, governance frameworks, and ethical decision-making to enterprise AI initiatives.",
+      "Understand Amazon Bedrock Guardrails, human oversight, risk classification, and AI lifecycle governance.",
+      "Analyze realistic enterprise scenarios and develop AI investment proposals, business cases, and governance frameworks."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 7,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 6,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 8,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 6,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 8,
+        "duration": "1.5h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 4,
+        "duration": "1.1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Hi! I'm Matheus Stangherlin, a technology educator, digital entrepreneur, bestselling Udemy instructor, and EdTech founder. Through my online courses, I've helped more than 85,000 learners worldwide develop practical skills in artificial intelligence, automation, software development, and digital technology.\n\nMy journey began in international trade, e-commerce, and financial markets. Over time, my curiosity about technology and innovation led me into software development, artificial intelligence, and educational entrepreneurship. Today, with over four years of experience in online education, I've created more than 60 courses in six languages, earning over 20,000 student reviews and multiple Bestseller recognitions on Udemy.\n\nBeyond teaching, I'm the founder of Longyu, an AI-powered platform for learning Mandarin Chinese, and Atomurus, an educational platform dedicated to making chemistry more accessible, interactive, and engaging. Both projects reflect my belief that technology can transform the way people learn.\n\nMy teaching style is practical, clear, and hands-on. I break complex topics into simple steps, explain the reasoning behind each concept, and guide you through real-world projects. I don't want you to simply understand technology — I want you to feel confident using it to build something meaningful.\n\nI believe artificial intelligence is opening extraordinary opportunities for anyone willing to learn, experiment, and create. Whether you're taking your first steps into technology, advancing your career, or building your own business, my goal is to help you develop the skills to turn your ideas into reality.\n\nI'm excited to be part of your learning journey, and I can't wait to see what you'll build!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist (AIB-C01) Exam Prep suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.4★ average from 21,778 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist (AIB-C01) Exam Prep is a all level AWS course from Matheus Stangherlin on Udemy. It runs about 7.5 hours, and holds 4.4★ from 21,778 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "AWS Certified Developer Associate (DVA-C03) Exam Prep Course",
     "slug": "aws-certified-developer-associate-dva-c03-exam-prep-course",
     "provider": "Udemy",
