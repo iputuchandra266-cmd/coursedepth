@@ -1,5 +1,304 @@
 [
   {
+    "title": "AWS AIB-C01 AI Business Strategist: 4 Practice Exams",
+    "slug": "aws-aib-c01-ai-business-strategist-4-practice-exams",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "IT Certification Labo",
+    "instructorSlug": "it-certification-labo",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/279507743_9327_5.jpg",
+    "rating": 4.6,
+    "reviews": 6,
+    "level": "All Level",
+    "updated": "12/2026",
+    "description": "Prepare for AIB-C01 with business scenarios on AI strategy, investment value, governance, and organizational adoption.",
+    "image": "https://img-c.udemycdn.com/course/480x270/7392915_1e6e.jpg",
+    "url": "https://trk.udemy.com/xJ1aZx",
+    "language": "English",
+    "certificate": true,
+    "students": 9,
+    "learn": [
+      "Prioritize AI use cases by business value, data readiness, and risk.",
+      "Define a baseline, success metrics, and criteria for scaling an AI pilot.",
+      "Select governance controls for bias, privacy, and operational risk.",
+      "Plan stakeholder engagement, training, and adoption across business teams."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 7,
+        "duration": "2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 7,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 4,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 4,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 7,
+        "duration": "1.8h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "IT Certification Laboは、IT資格の学習に取り組む方へ、模擬試験や分野別の問題演習コースを提供しています。AWS、Microsoft Azure、Salesforce、Oracle、CompTIAなどの資格を対象に、知識を設問の条件に合わせて使う練習を支援します。\n\n模擬試験で全体の理解度を確かめ、解説を使って迷った理由や誤答の原因を整理し、必要な分野を復習する。こうした演習と振り返りを重ねる学習を大切にしています。\n\n講座によって、言語、問題数、模試の回数、分野別演習の有無が異なります。学習段階や目的に合う形式を選べるよう、各コースの紹介ページで対象者と収録内容をご確認ください。\n\nIT Certification Labo provides practice tests and topic-focused question sets for learners preparing for IT certifications, including AWS, Microsoft Azure, Salesforce, Oracle, and CompTIA.\n\nOur courses are designed to help you check your understanding and practise applying technical knowledge to the requirements in a question. We encourage a simple study cycle: take a practice test, review the explanations and the choices you found difficult, revisit the relevant topics, and try again.\n\nCourse languages, question counts, test formats, and topic coverage vary. Please review each course page to choose the format that fits your goals and stage of preparation.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS AIB-C01 AI Business Strategist: 4 Practice Exams suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 6 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 29,
+    "access": "Lifetime access",
+    "moneyBack": true,
+    "summary": "AWS AIB-C01 AI Business Strategist: 4 Practice Exams is a all level AWS course from IT Certification Labo on Udemy. It runs about 8h, and holds 4.6★ from 6 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS AI Business Strategist (AIB-C01) 6 Practice Tests",
+    "slug": "aws-ai-business-strategist-aib-c01-6-practice-tests",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Steve Ballinger, MBA",
+    "instructorSlug": "steve-ballinger-mba",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/10634862_fb77_3.jpg",
+    "rating": 5,
+    "reviews": 1,
+    "level": "All Level",
+    "updated": "12/2026",
+    "description": "6 Full Practice Exams. 510 Total Questions With Explanations. Timed Prep AWS AI Business Strategist (AIB-C01) Exam",
+    "image": "https://img-c.udemycdn.com/course/480x270/7420487_3a82_3.jpg",
+    "url": "https://trk.udemy.com/9VKDVQ",
+    "language": "English",
+    "certificate": true,
+    "students": 128,
+    "access": "Akses",
+    "learn": [
+      "What you'll learn",
+      "Assess your understanding of the four AIB-C01 domains through six practice exams and 510 original questions.",
+      "Apply AI concepts to business scenarios involving strategy, value measurement, governance, and organizational readiness.",
+      "Evaluate competing answer choices using business objectives, constraints, evidence, and responsible AI principles.",
+      "Identify knowledge gaps and use answer explanations and AWS objective references to guide further study."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 5,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 5,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 8,
+        "duration": "2.1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 8,
+        "duration": "2h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "A VIP Udemy Instructor Partner who has helped more than 1 million learners in 220+ countries build practical skills for work. \n\nMy focus is helping professionals use ChatGPT and AI with more confidence, clarity, and practical purpose. I’m also in the top 3% of ChatGPT users worldwide (According to OpenAI) which means I spend a lot of hands-on time testing what actually works in real use and not just chasing the latest AI hype. \n\nMany people know AI is important, but they feel overwhelmed by the constant updates, confusing features, and pressure to keep up. They wonder: What should I actually use AI for? Am I prompting it correctly? How do I avoid generic answers? What is safe to put into AI? How do I avoid losing my own judgment? \n\nThat is where I can help. \n\nMy style is friendly, practical, and engaging. I like to make complex topics feel simple, useful, and even fun. Instead of flooding you with theory or buzzwords, I focus on real workplace problems turning scattered thoughts into useful next steps. \n\nMy courses are designed to be clear, practical, and easy to apply. Instead of overwhelming you with theory or technical jargon, I focus on examples, prompts, workflows, and step-by-step demonstrations you can actually use. \n\nI also lead Practical AI for Non-Technical Professionals, a community for people who want to stay current, build confidence, ask questions, discuss what matters, and learn how to use ChatGPT and AI tools without technical overwhelm. Inside the community, the focus is on practical prompt packs, workflow kits, quick videos, useful AI updates, live events, office hours, and honest discussion about what is helpful, what is overhyped, and how you can use AI more effectively.  \n\nIf you want clear, down-to-earth guidance with no awful AI hype from someone who uses AI daily and explains AI in a way that makes sense for busy professionals and have some fun at the same time you are in the right place! Please check out the courses and the community.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS AI Business Strategist (AIB-C01) 6 Practice Tests suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 5★ average from 1 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 31,
+    "moneyBack": true,
+    "summary": "AWS AI Business Strategist (AIB-C01) 6 Practice Tests is a all level AWS course from Steve Ballinger, MBA on Udemy. It runs about 8h, and holds 5★ from 1 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
+    "title": "AWS Certified AI Business Strategist AIB-C01 Practice Tests",
+    "slug": "aws-certified-ai-business-strategist-aib-c01-practice-tests",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Varad V",
+    "instructorSlug": "varad-v",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/6759310_da4f.jpg",
+    "rating": 4.6,
+    "reviews": 10673,
+    "level": "All Level",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "2 full length practice exams (85 questions) and one mini exam (40 questions)",
+    "image": "https://img-c.udemycdn.com/course/480x270/7413267_b8a8.jpg",
+    "url": "https://trk.udemy.com/MKrzmP",
+    "language": "English",
+    "certificate": true,
+    "students": 10673,
+    "access": "Akses",
+    "learn": [
+      "Practice to get the AWS AI Business Strategist certification",
+      "Apply foundational AI concepts and terminology to business contexts. Select appropriate AI solution types based on business requirements and constraints.",
+      "Use generative AI techniques to achieve business outcomes. Develop and prioritize AI strategies that align with organizational objectives.",
+      "Position AI initiatives for competitive advantage and business model transformation. Apply responsible AI principles and tradeoffs",
+      "Apply AI Governance. Identify risks and develop risk mitigation strategies",
+      "Assess organizational readiness across people, process and technology. Evaluate data and infrastructure foundations.",
+      "Lead enterprise-wide change management. Scale AI initiatives from pilots to enterprise-wide deployments"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 5,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 7,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 7,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 7,
+        "duration": "1.8h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 6,
+        "duration": "1.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "As the Founder and CEO of ConnectedWorld Technology Solutions, I leverage my extensive experience and expertise in AI and Machine Learning, IT and business consulting to deliver cutting-edge solutions with a focus on AWS. My mission is to help clients harness the power of AI/ML to create value, optimize performance, and drive innovation in their businesses.\n\n\n\nBefore launching ConnectedWorld, I spent over three decades in Technology Management and Consulting. More recently, I was a strategic advisor to CXOs at Amazon Web Services and Salesforce in the USA, where I led multi-million dollar projects, managed end-to-end product releases, and designed and implemented cloud-native and hybrid cloud solutions for global clients.\n\n\n\nI am passionate about sharing my knowledge and insights through blogging, self-publishing, and speaking at industry events. I'm an active blogger on AWS, Salesforce and medium and have written two books under the pen name Jee Va, that are available from Amazon.\n\n\n\nI have numerous certifications in AI/ML, AWS, Salesforce and other leading platforms.\n\n\n\nI hold advanced degrees in engineering (IIT Madras), computer science (GWU), and business administration (NYU, MIT) in the USA.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS Certified AI Business Strategist AIB-C01 Practice Tests suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 10,673 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "duration": "8h total",
+    "sections": 5,
+    "lectures": 32,
+    "moneyBack": true,
+    "summary": "AWS Certified AI Business Strategist AIB-C01 Practice Tests is a all level AWS course from Varad V on Udemy. It runs about 8h, and holds 4.6★ from 10,673 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure",
+    "requirements": "A computer with internet. No prior experience needed."
+  },
+  {
     "title": "AWS Certified AI Business Strategist AIB-C01 Practice Exams",
     "slug": "aws-certified-ai-business-strategist-aib-c01-practice",
     "provider": "Udemy",
