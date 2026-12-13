@@ -1,5 +1,344 @@
 [
   {
+    "title": "Agentic AI Masters 2026: LangChain, LangGraph & CrewAI",
+    "slug": "agentic-ai-masters-2026-langchain-langgraph-crewai",
+    "provider": "Udemy",
+    "category": "LangGraph",
+    "categorySlug": "langgraph",
+    "instructor": "Dr. Satyajit Pattnaik",
+    "instructorSlug": "dr-satyajit-pattnaik",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/174695870_71f7_2.jpg",
+    "rating": 4.5,
+    "reviews": 232,
+    "level": "All Level",
+    "duration": "64.5 hours",
+    "updated": "12/2026",
+    "description": "Master Python to Production-Grade AI Agents: LLMs, RAG, LangChain, LangGraph, LangSmith, CrewAI, n8n and Multi Agents",
+    "image": "https://img-c.udemycdn.com/course/480x270/7089311_62f8_2.jpg",
+    "url": "https://trk.udemy.com/jRqYaM",
+    "language": "English",
+    "certificate": true,
+    "students": 2531,
+    "sections": 41,
+    "lectures": 311,
+    "access": "Akses",
+    "requirements": "Basic knowledge on Machine Learning is beneficial but not mandatory",
+    "learn": [
+      "Build a solid foundation in Python programming to effectively implement AI concepts and applications.",
+      "Understand the complete pipeline of Natural Language Processing, from data preprocessing to model deployment.",
+      "Learn how transformer models revolutionize NLP tasks, and how to leverage them for various applications.",
+      "Explore the essentials of Large Language Models (LLMs) and their applications in generative tasks.",
+      "Gain hands-on experience with Retrieval-Augmented Generation (RAG) and Langchain for building advanced AI applications.",
+      "Develop skills in crafting effective prompts to optimize model performance and achieve desired outputs.",
+      "Learn how to utilize vector databases for efficient storage and retrieval of embeddings in AI projects.",
+      "Build intelligent AI agents and chains using LangChain for complex task automation.",
+      "Design stateful, reliable multi-agent workflows using LangGraph for production-grade agentic systems.",
+      "Orchestrate collaborative AI teams with CrewAI and implement low-code automation using n8n.",
+      "Implement guardrails and safety mechanisms to create secure, trustworthy, and reliable AI agents.",
+      "Design, develop, and deploy real-world autonomous multi-agent systems that can reason, plan, and collaborate.",
+      "Learn LangSmith to trace, debug, evaluate, and monitor AI agents in production environments."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 37,
+        "duration": "7.6h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 44,
+        "duration": "9.1h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 36,
+        "duration": "7.5h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 56,
+        "duration": "11.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 40,
+        "duration": "8.2h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 51,
+        "duration": "10.5h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 47,
+        "duration": "10h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Dr. Satyajit Pattnaik is a seasoned Data/AI professional based in Hong Kong, renowned for transforming complex data into actionable insights. With over 40,000 followers on LinkedIn and 115,000+ subscribers on YouTube, he combines his expertise in generative ai, machine learning, deep learning, and analytics to mentor aspiring data analysts, scientists & AI engineers.\n\nA graduate of the Swiss School of Business and Management, Satyajit has spearheaded innovative research in voice-based patient classification, achieving remarkable accuracy rates.\n\nHe has trained over 200,000 professionals, including his YouTube channel, where he shares valuable insights and tutorials. Satyajit is also an advocate for generative AI, having conducted workshops that empower learners to harness cutting-edge technologies. His passion for education and commitment to the data community make him a valuable resource for anyone looking to advance their skills in data analytics.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Agentic AI Masters 2026: LangChain, LangGraph & CrewAI suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 232 students, our Udemy course reviews put it above most LangGraph alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Agentic AI Masters 2026: LangChain, LangGraph & CrewAI is a all level LangGraph course from Dr. Satyajit Pattnaik on Udemy. It runs about 64.5 hours, and holds 4.5★ from 232 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through LangGraph",
+    "skipIf": "You already work professionally in LangGraph and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Context Engineering Masterclass: LLMs, RAG & Agents",
+    "slug": "context-engineering-masterclass-llms-rag-agents",
+    "provider": "Udemy",
+    "category": "Software Engineering",
+    "categorySlug": "software-engineering",
+    "instructor": "Paulo Dichone | Software Engineer, AWS Cloud Practitioner & Instructor",
+    "instructorSlug": "paulo-dichone-software-engineer-aws-cloud-practitioner-instructor",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/9230936_41ae_12.jpg",
+    "rating": 4.5,
+    "reviews": 54,
+    "level": "All Level",
+    "duration": "10 hours",
+    "updated": "12/2026",
+    "description": "Master context engineering, RAG pipelines, memory systems & agent design to build production-ready LLM apps",
+    "image": "https://img-c.udemycdn.com/course/480x270/7195087_e4d1.jpg",
+    "url": "https://trk.udemy.com/Pz57WM",
+    "language": "English",
+    "certificate": true,
+    "students": 1085,
+    "sections": 10,
+    "lectures": 52,
+    "access": "Akses",
+    "requirements": "Basic familiarity with LLMs or generative AI tools such as ChatGPT, Claude, or an LLM API is recommended Some programming experience (Python or JavaScript) helps with the practical implementation examples No prior RAG or vector database experience is required; all concepts are explained from the ground up",
+    "learn": [
+      "Understand how context windows, token economics, and attention limits affect LLM output quality",
+      "Design reliable context assembly pipelines that deliver the right info in the right order",
+      "Build production-grade RAG systems using chunking, hybrid search, reranking, and compression",
+      "Design memory systems for AI apps, including short-term, long-term, and agent memory",
+      "Evaluate and improve RAG quality with metrics, context audits, and observability",
+      "Engineer context for AI agents using templates, tool outputs, and multi-step state management",
+      "Apply production and enterprise patterns for scalable, secure, cost-effective LLM applications",
+      "Implement prompt caching strategies that reduce API costs by up to 90%",
+      "Create team context standards, versioning workflows, and reusable context libraries"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 5,
+        "duration": "1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 9,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 7,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 7,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 6,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 9,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 9,
+        "duration": "1.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, I’m Paulo – Your Guide to Mastering Development, Cloud, and AI Engineering\n\nWith a passion for empowering learners, I’ve had the privilege of teaching over 350,000 students across 175 countries. Whether you’re diving into Android, Java, Flutter, AWS Cloud, or venturing into the world of AI engineering, I’m here to help you unlock your full potential.\n\n\n\nMy Expertise\n\nI bring extensive hands-on experience in:\n\n    AI Engineering \n\n    Mobile App Development (Android & iOS)\n\n    Cross-Platform Development (Flutter, Dart, and JavaFX)\n\n    AWS Cloud Solutions\n\n\nAnd now, I’m also focused on the AI engineering landscape, helping developers leverage the power of machine learning and automation in their projects.\n\n\n\nMy Mission\n\nNo matter where you are in your journey—whether you're just starting or looking to sharpen advanced skills—my courses are designed to make you an exceptional developer and AWS Cloud Practitioner, equipped to tackle real-world challenges. Beyond coding, I enjoy spending time with my growing family, playing the guitar and mandolin, and traveling whenever I get the chance.\n\n\n\nReady to Get Started?\n\n\n\nAndroid Development:\n\nThe Comprehensive Android Development Masterclass\nLearn Android from scratch.  This beginner-friendly course covers everything you need to build Android apps confidently, no prior experience required.\n\nThe Complete Intermediate Android Masterclass\nMaster essential Android topics like WorkManager API, ROOM Database, and background operations to level up your mobile development skills.\n\nCross-Platform & Web Development:\n\nFlutter & Dart - The Complete App Development Course\nDevelop beautiful iOS and Android apps with a single codebase using Dart and Flutter.\n\nAngularDart - Build Dynamic Web Apps with Angular & Dart\nLearn one of the most powerful web frameworks, Angular, combined with Dart to create interactive web applications.\n\nTornadoFX - Build JavaFX Applications with Kotlin\nCraft amazing desktop apps using Kotlin and JavaFX, taking advantage of Kotlin’s simplicity and expressiveness.\n\n\n\nAWS Cloud Mastery:\n\nAmazon EC2 Master Class (Includes Auto Scaling & Load Balancer)\n\nAmazon ECS & Fargate Masterclass\n\nAmazon EKS with Kubernetes\n\nAWS AppSync & Amplify\n\nAWS Lambda and Serverless Framework\nThese courses are designed to make you proficient with cloud technologies, covering key AWS services to help you build scalable and efficient cloud solutions.\n\n\n\nMaster Java:\n\nJava Masterclass - Beginner to Expert Guide\nLearn Java from the ground up and gain the skills to build powerful applications.\n\nJava Design Patterns - The Complete Masterclass\nDevelop reliable, maintainable software using proven design patterns that are fundamental to professional Java programming.\n\nThe Future of Development: AI Engineering\n\nI'm passionate about helping students explore the intersection of AI and software development. In my upcoming AI courses, I’ll show you how to integrate AI solutions into mobile apps and cloud systems, empowering you to become a cutting-edge developer with AI capabilities.\n\nI look forward to welcoming you to my courses and being part of your journey to becoming the best developer, cloud practitioner, and AI engineer you can be.\n\nSee you inside?",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Context Engineering Masterclass: LLMs, RAG & Agents suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 54 students, our Udemy course reviews put it above most Software Engineering alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Context Engineering Masterclass: LLMs, RAG & Agents is a all level Software Engineering course from Paulo Dichone | Software Engineer, AWS Cloud Practitioner & Instructor on Udemy. It runs about 10 hours, and holds 4.5★ from 54 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Software Engineering",
+    "skipIf": "You already work professionally in Software Engineering and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "AI Engineering Fundamentals",
+    "slug": "ai-engineering-fundamentals",
+    "provider": "Udemy",
+    "category": "Web Development",
+    "categorySlug": "web-development",
+    "instructor": "TechBricks Lab",
+    "instructorSlug": "techbricks-lab",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/330537533_377a_3.jpg",
+    "rating": 4.7,
+    "reviews": 29,
+    "level": "All Level",
+    "duration": "23.5 hours",
+    "updated": "12/2026",
+    "description": "Build production-grade LLM apps with OpenAI SDK: RAG, agents, prompt security, LLM evaluation, & deployment",
+    "image": "https://img-c.udemycdn.com/course/480x270/7087527_0e55.jpg",
+    "url": "https://trk.udemy.com/QYk7zz",
+    "language": "English",
+    "certificate": true,
+    "students": 427,
+    "sections": 10,
+    "lectures": 223,
+    "access": "Akses",
+    "requirements": "Basic Python knowledge. No prior AI, ML, or deep learning experience is required to get started. A computer with at least 8 GB of RAM and a stable internet connection. Curiosity and a willingness to think like a scientist: form hypotheses, run tests, and iterate based on evidence; we'll teach the rest. Familiarity with using a terminal or command line is helpful, but every command is walked through step by step.",
+    "learn": [
+      "Build a mini Transformer from scratch and understand self-attention, multi-head attention, positional encoding, and GPT-style autoregressive generation",
+      "Master tokenization (BPE, WordPiece, SentencePiece) and control LLM outputs using temperature, top-k, top-p sampling, streaming, and context windows",
+      "Apply prompt engineering techniques: zero-shot, few-shot, chain-of-thought, ReAct, prompt chaining, and JSON-mode structured output extraction",
+      "Defend LLM apps against prompt injection and jailbreaks by building a secure chatbot with input validation and defensive system prompts",
+      "Set up a professional AI dev environment with API key hygiene, determinism controls, logging, and run open-source models locally using Ollama"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 30,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 38,
+        "duration": "4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 30,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 27,
+        "duration": "2.9h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 32,
+        "duration": "3.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 39,
+        "duration": "4.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 27,
+        "duration": "2.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, we're techBricks: a collective of scientists, engineers, and educators on a mission to make Artificial Intelligence and Machine Learning genuinely understandable, rigorously taught, and immediately practical.\n\n\n\nOur team brings together 45+ years of combined experience across leading universities and industry research labs, where we've published peer-reviewed work, shipped production AI systems, and mentored hundreds of students, engineers, and PhD candidates. We've sat on both sides of the table: the academic side that demands precision, and the industry side that demands results. techBricks is what happens when those two worlds finally agree on how AI should be taught.\n\n\n\nWHY THE \"SCIENTIFIC APPROACH\" MATTERS\n\n\n\nMost AI courses teach you to copy a notebook. We teach you to think like a scientist:\n\n• Start with a clear hypothesis and a measurable goal\n\n• Understand the math and intuition behind every algorithm — no black boxes\n\n• Design experiments, control variables, and read results honestly\n\n• Iterate based on evidence, not vibes\n\n• Communicate findings the way real research teams do",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AI Engineering Fundamentals suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 29 students, our Udemy course reviews put it above most Web Development alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AI Engineering Fundamentals is a all level Web Development course from TechBricks Lab on Udemy. It runs about 23.5 hours, and holds 4.7★ from 29 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Web Development",
+    "skipIf": "You already work professionally in Web Development and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "AWS AIB-C01 AI Business Strategist: 4 Practice Exams",
     "slug": "aws-aib-c01-ai-business-strategist-4-practice-exams",
     "provider": "Udemy",
