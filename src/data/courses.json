@@ -1,5 +1,118 @@
 [
   {
+    "title": "System Design Masterclass for Test Engineering: AI and Scale",
+    "slug": "system-design-masterclass-for-test-engineering-ai-and-scale",
+    "provider": "Udemy",
+    "category": "System Design Interview",
+    "categorySlug": "system-design-interview",
+    "instructor": "Tejasvi Hegde",
+    "instructorSlug": "tejasvi-hegde",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/27522982_93c2_11.jpg",
+    "rating": 5,
+    "reviews": 1,
+    "level": "All Level",
+    "duration": "23 hours",
+    "updated": "12/2026",
+    "description": "For QA and test engineers: design and test AI agents, RAG, microservices and caching, with capstones and quizzes",
+    "image": "https://img-c.udemycdn.com/course/480x270/7435537_54ce_2.jpg",
+    "url": "https://trk.udemy.com/WOVnyX",
+    "language": "English",
+    "certificate": true,
+    "students": 16,
+    "sections": 22,
+    "lectures": 172,
+    "access": "Akses",
+    "requirements": "Basic experience in software testing or QA A general understanding of how web applications and APIs work No coding is required; no cloud account or paid tool is needed",
+    "learn": [
+      "Read and draw architecture, data-flow, sequence and state diagrams, and use them to find risks before code is written",
+      "Write testable requirements, invariants and contracts for a distributed system",
+      "Choose and justify technologies: data stores, caches, queues, streams, gateways, search and serverless",
+      "Apply the common scaling and resilience patterns and name the test each one needs",
+      "Estimate capacity and reason about latency, availability and failure modes",
+      "Explain how LLM applications, RAG pipelines and agents are built, and where they fail",
+      "Design test strategies for AI systems: oracles, judges, statistics, agent harnesses and release gates",
+      "Complete three capstone designs with test plans and release-readiness evidence",
+      "Follow 35 hands-on labs with real code (Redis, Postgres, Kafka API, nginx, k6, local models, RAG), each built, broken and tested"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 29,
+        "duration": "3.9h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 19,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 28,
+        "duration": "3.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 28,
+        "duration": "3.7h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 23,
+        "duration": "3h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 23,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 22,
+        "duration": "2.9h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, This is Tejasvi\n\nI’m a Principal Engineer and the founder of CourseSmith & AlgoViz, My day job is building test and infrastructure automation, CI/CD pipelines, and the software behind them.\n\nAcross my career I’ve worked with open-source and commercial tools for UI, API and mobile test automation, and with the frameworks that tie them into delivery pipelines.\n\nI teach because I want to share what I’ve learned the hard way. My courses focus on the tools and practices that teams use today: test automation, pipelines from a first commit to a production release, DevOps habits such as infrastructure as code and observability, and the way AI is changing how we write, run and analyse tests.\n\nMost lessons are built around real projects, real code, and real failures, so you learn how things break as well as how they work.\n\nWhether you’re a job seeker, a developer who needs to own quality, or an engineer trying to move a team forward, the goal is the same: learn something new, or sharpen what you already know, and take it back to work.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is System Design Masterclass for Test Engineering: AI and Scale suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 5★ average from 1 students, our Udemy course reviews put it above most System Design Interview alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "System Design Masterclass for Test Engineering: AI and Scale is a all level System Design Interview course from Tejasvi Hegde on Udemy. It runs about 23 hours, and holds 5★ from 1 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through System Design Interview",
+    "skipIf": "You already work professionally in System Design Interview and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "Agentic AI Masters 2026: LangChain, LangGraph & CrewAI",
     "slug": "agentic-ai-masters-2026-langchain-langgraph-crewai",
     "provider": "Udemy",
