@@ -1,5 +1,220 @@
 [
   {
+    "title": "FULL STACK PYTHON ARCHITECT: DJANGO + REACT + VIBE CODING",
+    "slug": "full-stack-python-architect-django-react-vibe-coding",
+    "provider": "Udemy",
+    "category": "Full Stack Web Development",
+    "categorySlug": "full-stack-web-development",
+    "instructor": "StudyEasy Organization",
+    "instructorSlug": "studyeasy-organization",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/15843944_2e5c_9.jpg",
+    "rating": 4.6,
+    "reviews": 21357,
+    "level": "All Level",
+    "duration": "61.5 hours",
+    "updated": "12/2026",
+    "description": "Master Python, Django, React, REST APIs, Docker, Auth, AI-powered development & full-stack projects + FREE 6 months IDE",
+    "image": "https://img-c.udemycdn.com/course/480x270/7199561_7b98_4.jpg",
+    "url": "https://trk.udemy.com/yZVnn2",
+    "language": "English",
+    "certificate": true,
+    "students": 247280,
+    "sections": 66,
+    "lectures": 573,
+    "access": "Akses",
+    "requirements": "A computer with the ability to run a code editor, web browser, and local development tools Basic familiarity with programming concepts is helpful, though the course is designed for all levels Installable development environment for Python, JavaScript, Node.js, and Docker PyCharm or a similar IDE for editing code and managing project files A willingness to practice by completing coding exercises and knowledge checks Internet access for downloading dependencies, packages, and project resources",
+    "learn": [
+      "Understand the full stack architecture of a Django and React application",
+      "Build and update frontend UI components and templates for web applications",
+      "Apply JavaScript fundamentals including variables, functions, arrays, objects, loops, and promises",
+      "Use Python collections, type hints, OOP, and file handling in practical development scenarios",
+      "Organize scalable project structures and follow professional best practices",
+      "Integrate authentication and environment configuration in a Django backend",
+      "Dockerize frontend components and understand container-based development workflows",
+      "Implement asynchronous task processing concepts with Celery",
+      "Test application features and verify React, Docker, and architecture knowledge",
+      "Use prompting techniques to generate better code with AI-assisted development",
+      "Practise every topic with free JetBrains Academy quizzes inside PyCharm"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 103,
+        "duration": "11h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 89,
+        "duration": "9.6h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 88,
+        "duration": "9.5h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 68,
+        "duration": "7.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 80,
+        "duration": "8.6h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 57,
+        "duration": "6.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 88,
+        "duration": "9.4h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "StudyEasy Organization helps you become a job-ready software and AI engineer by building real projects, not just watching slides.\n\nOur courses are taught by Chaand Sheikh, who has been teaching programming for more than 12 years. Over 240,000 learners have joined our courses and left more than 21,000 reviews.\n\nWhat you can learn with us:\n\n• AI Engineering: LLM APIs, RAG, evaluations, AI agents and MCP\n\n• Claude AI: prompting, Projects, Claude Code and Claude certification exam prep\n\n• Machine Learning: from your first model to deployment and MLOps\n\n• Full Stack Java: Java, JSP, Hibernate, Spring Boot, Spring AI and React\n\n• Full Stack Python: Django, FastAPI, React, Docker and AWS\n\nEvery course starts from the basics and grows step by step into complete, working applications. Concepts are explained with clear visuals, real code in the IDE and a calm, friendly teaching style, so beginners can follow along and experienced developers can level up fast.\n\nWe keep our courses up to date as tools change, and we read every question and review to keep improving the lessons.\n\nIf you want to move from \"I watched a tutorial\" to \"I can build this myself\", you are in the right place. Welcome to StudyEasy!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is FULL STACK PYTHON ARCHITECT: DJANGO + REACT + VIBE CODING suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 21,357 students, our Udemy course reviews put it above most Full Stack Web Development alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "FULL STACK PYTHON ARCHITECT: DJANGO + REACT + VIBE CODING is a all level Full Stack Web Development course from StudyEasy Organization on Udemy. It runs about 61.5 hours, and holds 4.6★ from 21,357 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Full Stack Web Development",
+    "skipIf": "You already work professionally in Full Stack Web Development and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Forward Deployed Engineer (FDE) Projects 2027",
+    "slug": "forward-deployed-engineer-fde-projects-2027",
+    "provider": "Udemy",
+    "category": "Artificial Intelligence (AI)",
+    "categorySlug": "artificial-intelligence-ai",
+    "instructor": "AI University",
+    "instructorSlug": "ai-university",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/324113107_f879_2.jpg",
+    "rating": 4.1,
+    "reviews": 192,
+    "level": "All Level",
+    "duration": "3.5 hours",
+    "updated": "12/2026",
+    "description": "Build Real-World AI Projects with Python, RAG, AI Agents, Evaluation, Monitoring and FDE Portfolio Skills",
+    "image": "https://img-c.udemycdn.com/course/480x270/7448247_15f7_3.jpg",
+    "url": "https://trk.udemy.com/zzJ6qM",
+    "language": "English",
+    "certificate": true,
+    "students": 101,
+    "sections": 5,
+    "lectures": 23,
+    "access": "Akses",
+    "requirements": "Basic Python knowledge. No prior experience needed.",
+    "learn": [
+      "Build 3 practical AI projects structured like real Forward Deployed Engineer (FDE) client engagements.",
+      "Develop a document intelligence system using Retrieval-Augmented Generation (RAG) with source references.",
+      "Build AI agents with tools, guardrails, error handling, and human-in-the-loop workflows.",
+      "Evaluate AI systems using test sets, accuracy, grounding, and measurable performance improvements.",
+      "Implement monitoring, alerts, reliability metrics, and continuous improvement for AI applications.",
+      "Create professional project documentation, portfolio case studies, and interview-ready project explanations."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 5,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 5,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 5,
+        "duration": "0.7h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 4,
+        "duration": "0.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 4,
+        "duration": "0.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "AI University is a dedicated education initiative built around one goal: making Artificial Intelligence genuinely usable in everyday life, work, and engineering practice. Founded by an AI professional with hands-on industry and applied research experience across Generative AI, Prompt Engineering, Machine Learning, and real-world AI systems - bridging the gap between AI theory and practical application.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 2,
+      "3": 5,
+      "4": 10,
+      "5": 82
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Forward Deployed Engineer (FDE) Projects 2027 suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.1★ average from 192 students, our Udemy course reviews put it above most Artificial Intelligence (AI) alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Forward Deployed Engineer (FDE) Projects 2027 is a all level Artificial Intelligence (AI) course from AI University on Udemy. It runs about 3.5 hours, and holds 4.1★ from 192 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Artificial Intelligence (AI)",
+    "skipIf": "You already work professionally in Artificial Intelligence (AI) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "System Design Masterclass for Test Engineering: AI and Scale",
     "slug": "system-design-masterclass-for-test-engineering-ai-and-scale",
     "provider": "Udemy",
