@@ -1,5 +1,367 @@
 [
   {
+    "title": "Intro to AI Agents and Agentic AI",
+    "slug": "intro-to-ai-agents-and-agentic-ai",
+    "provider": "Udemy",
+    "category": "Artificial Intelligence (AI)",
+    "categorySlug": "artificial-intelligence-ai",
+    "instructor": "365 Careers",
+    "instructorSlug": "365-careers",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/8280056_7887_3.jpg",
+    "rating": 4.5,
+    "reviews": 104196,
+    "level": "All Level",
+    "duration": "2 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Understand How AI Agents Work and How to Leverage This Technology to Transform Your Business and Career",
+    "image": "https://img-c.udemycdn.com/course/480x270/6791359_66d8_2.jpg",
+    "url": "https://trk.udemy.com/Jkxk6Q",
+    "language": "English",
+    "certificate": true,
+    "students": 353301,
+    "sections": 9,
+    "lectures": 54,
+    "access": "Akses",
+    "requirements": "No prior knowledge is required",
+    "learn": [
+      "Understand AI agents and the underlying technology",
+      "How to skyrocket productivity using AI agents",
+      "How to build AI agents",
+      "Understand key Artificial Intelligence concepts and build a solid foundation",
+      "Acquire an understanding of different AI agent types",
+      "Understand why AI agent architecture is essential for building effective systems"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 8,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 7,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 10,
+        "duration": "0.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 7,
+        "duration": "0.3h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 6,
+        "duration": "0.3h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "365 Careers is the #1 best-selling provider of business, finance, data science and AI courses on Udemy. The company’s courses have been taken by more than 4,000,000 students in 210 countries. People working at world-class firms like Apple, PayPal, and Citibank have completed 365 Careers trainings.    \n\nCurrently, 365 focuses on the following topics on Udemy:    1) Finance – Finance fundamentals, Financial modeling in Excel, Valuation, Accounting, Capital budgeting, Financial statement analysis (FSA), Investment banking (IB), Leveraged buyout (LBO), Financial planning and analysis (FP&A), Corporate budgeting, applying Python for Finance, Tesla valuation case study, CFA, ACCA, and CPA\n\n2) Data science – Statistics, Mathematics, Probability, SQL, Python programming, Python for Finance, Business Intelligence, R, Machine Learning, TensorFlow, Tableau, the integration of SQL and Tableau, the integration of SQL, Python, Tableau, Power BI, Credit Risk Modeling, and Credit Analytics, Data literacy, Product Management, Pandas, Numpy, Python Programming, Data Strategy\n\n3) Entrepreneurship – Business Strategy, Management and HR Management, Marketing, Decision Making, Negotiation, and Persuasion, Tesla's Strategy and Marketing\n\n4) Office productivity – Microsoft Excel, PowerPoint, Microsoft Word, and Microsoft Outlook\n\n5) Blockchain for Business\n\nAll of our courses are:  \n\n- Pre-scripted  \n\n- Hands-on    \n\n- Laser-focused   \n\n- Engaging   \n\n- Real-life tested   \n\nBy choosing 365 Careers, you make sure you will learn from proven experts, who have a passion for teaching, and can take you from beginner to pro in the shortest possible amount of time.  \n\nIf you want to become a financial analyst, a data scientist, a business analyst, a data analyst, a business intelligence analyst, a business executive, a finance manager, an FP&A analyst, an investment banker, or an entrepreneur\n\n365 Careers’ courses are the perfect place to start.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Intro to AI Agents and Agentic AI suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 104,196 students, our Udemy course reviews put it above most Artificial Intelligence (AI) alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Intro to AI Agents and Agentic AI is a all level Artificial Intelligence (AI) course from 365 Careers on Udemy. It runs about 2 hours, and holds 4.5★ from 104,196 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Artificial Intelligence (AI)",
+    "skipIf": "You already work professionally in Artificial Intelligence (AI) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Generative AI Architectures with LLM, Prompt, RAG, Vector DB",
+    "slug": "generative-ai-architectures-with-llm-prompt-rag-vector-db",
+    "provider": "Udemy",
+    "category": "Generative AI (GenAI)",
+    "categorySlug": "generative-ai-genai",
+    "instructor": "Mehmet Ozkaya",
+    "instructorSlug": "mehmet-ozkaya",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/31024906_2abc_5.jpg",
+    "rating": 4.5,
+    "reviews": 34138,
+    "level": "All Level",
+    "duration": "7.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Design and Integrate AI-Powered S/LLMs into Enterprise Apps using Prompt Engineering, RAG, Fine-Tuning and Vector DBs",
+    "image": "https://img-c.udemycdn.com/course/480x270/6277173_6e4f.jpg",
+    "url": "https://trk.udemy.com/gR2RKA",
+    "language": "English",
+    "certificate": true,
+    "students": 79269,
+    "sections": 13,
+    "lectures": 89,
+    "access": "Akses",
+    "requirements": "Basics of Software Developments",
+    "learn": [
+      "What you'll learn",
+      "Generative AI Model Architectures (Types of Generative AI Models)",
+      "Transformer Architecture: Attention is All you Need",
+      "Large Language Models (LLMs) Architectures",
+      "Text Generation, Summarization, Q&A, Classification, Sentiment Analysis, Embedding Semantic Search",
+      "Generate Text with ChatGPT: Understand Capabilities and Limitations of LLMs (Hands-on)",
+      "Function Calling and Structured Outputs in Large Language Models (LLMs)",
+      "LLM Providers: OpenAI, Meta AI, Anthropic, Hugging Face, Microsoft, Google and Mistral AI",
+      "LLM Models: OpenAI ChatGPT, Meta Llama, Anthropic Claude, Google Gemini, Mistral Mixral, xAI Grok",
+      "SLM Models: OpenAI ChatGPT 4o mini, Meta Llama 3.2 mini, Google Gemma, Microsoft Phi 3.5",
+      "How to Choose LLM Models: Quality, Speed, Price, Latency and Context Window",
+      "Interacting Different LLMs with Chat UI: ChatGPT, LLama, Mixtral, Phi3",
+      "Installing and Running Llama and Gemma Models Using Ollama",
+      "Modernizing Enterprise Apps with AI-Powered LLM Capabilities",
+      "Designing the 'EShop Support App' with AI-Powered LLM Capabilities",
+      "Advanced Prompting Techniques: Zero-shot, One-shot, Few-shot, COT",
+      "Design Advanced Prompts for Ticket Detail Page in EShop Support App w/ Q&A Chat and RAG",
+      "The RAG Architecture: Ingestion with Embeddings and Vector Search",
+      "E2E Workflow of a Retrieval-Augmented Generation (RAG) - The RAG Workflow",
+      "End-to-End RAG Example for EShop Customer Support using OpenAI Playground",
+      "Fine-Tuning Methods: Full, Parameter-Efficient Fine-Tuning (PEFT), LoRA, Transfer",
+      "End-to-End Fine-Tuning a LLM for EShop Customer Support using OpenAI Playground",
+      "Choosing the Right Optimization – Prompt Engineering, RAG, and Fine-Tuning",
+      "Vector Database and Semantic Search with RAG",
+      "Explore Vector Embedding Models: OpenAI - text-embedding-3-small, Ollama - all-minilm",
+      "Explore Vector Databases: Pinecone, Chroma, Weaviate, Qdrant, Milvus, PgVector, Redis",
+      "Using LLMs and VectorDBs as Cloud-Native Backing Services in Microservices Architecture",
+      "Design EShop Support with LLMs, Vector Databases and Semantic Search",
+      "Design EShop Support with Azure Cloud AI Services: Azure OpenAI, Azure AI Search",
+      "Develop .NET to integrate LLM models and performs Classification, Summarization, Data extraction, Anomaly detection, Translation and Sentiment Analysis use case",
+      "Develop RAG – Retrieval-Augmented Generation with .NET, implement the full RAG flow with real examples using .NET and Qdrant"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 14,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 10,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 13,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 13,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 12,
+        "duration": "1h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 15,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 12,
+        "duration": "0.9h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Software Architect with 15+ years of experience designing enterprise systems at global companies. More than 250,000 learners have taken my courses, many of them through Udemy Business in the IT departments of large companies.\n\nToday I focus on how enterprise software teams deliver real work with AI agents: using coding agents like Claude Code and GitHub Copilot on real codebases, then building their own agents with Microsoft Agent Framework, MCP and .NET.\n\nMy courses follow one path:\n\n• Use AI agents: Agentic Coding with Claude Code, and Agentic Coding with GitHub Copilot\n\n• Build AI agents: Agentic AI Architectures, and Agentic AI Development with Agent Framework, MCP and .NET\n\n• Foundations: Generative AI Architectures, .NET Microservices, Microservices Architecture and Cloud-Native\n\nMy courses are built around real-world applications, with the source code on GitHub.\n\nI share code on GitHub (mehmetozkaya) and write about enterprise AI on Medium.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Generative AI Architectures with LLM, Prompt, RAG, Vector DB suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 34,138 students, our Udemy course reviews put it above most Generative AI (GenAI) alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Generative AI Architectures with LLM, Prompt, RAG, Vector DB is a all level Generative AI (GenAI) course from Mehmet Ozkaya on Udemy. It runs about 7.5 hours, and holds 4.5★ from 34,138 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Generative AI (GenAI)",
+    "skipIf": "You already work professionally in Generative AI (GenAI) and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Agentic AI Projects: FastAPI, MCP, AWS Deploy & Gemini 3",
+    "slug": "agentic-ai-projects-fastapi-mcp-aws-deploy-gemini-3",
+    "provider": "Udemy",
+    "category": "AI Agents & Agentic AI",
+    "categorySlug": "ai-agents-agentic-ai",
+    "instructor": "Laxmi Kant | KGP Talkie",
+    "instructorSlug": "laxmi-kant-kgp-talkie",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/34643020_cce7_6.jpg",
+    "rating": 4.6,
+    "reviews": 117,
+    "level": "All Level",
+    "duration": "27 hours",
+    "updated": "12/2026",
+    "description": "Build & Deploy 10 Production AI Agents with LangChain v1, LangGraph, MCP, Gemini 3, FastAPI, Streamlit & AWS EC2",
+    "image": "https://img-c.udemycdn.com/course/480x270/7007473_55ce_6.jpg",
+    "url": "https://trk.udemy.com/rE7EN3",
+    "language": "English",
+    "certificate": true,
+    "students": 2196,
+    "sections": 28,
+    "lectures": 259,
+    "access": "Akses",
+    "requirements": "Basic knowledge of Python, including functions, variables, and working with libraries Familiarity with running Python code in notebooks or a code editor like VS Code A computer with internet access to use cloud APIs and developer tools Willingness to learn and experiment with AI and new technologies No prior LangChain, LangGraph, or MCP experience required — everything is taught from the ground up",
+    "learn": [
+      "Build real AI agents using LangChain and Google Gemini that can reason, use tools, and complete tasks autonomously",
+      "Design agent architectures using ReAct patterns, tool calling, and structured decision making",
+      "Implement short-term and long-term memory in AI agents using databases and embeddings for personalized experiences",
+      "Create and manage agent tools for web search, weather, finance, document analysis, and external APIs",
+      "Apply prompt engineering techniques to control agent behavior, improve output quality, and guide tool usage",
+      "Add safety layers such as guardrails, human-in-the-loop approval, and middleware controls to prevent errors and misuse",
+      "Stream real-time responses and generate structured outputs from AI agents in production-style applications",
+      "Secure AI agents with sandboxed code execution to prevent file deletion, credential leaks, and system risks",
+      "Build REST APIs for AI agents using FastAPI with validation, CORS, and production-ready patterns",
+      "Develop full-stack AI applications using Streamlit connected to LangChain agents",
+      "Deploy AI agents on AWS EC2 and configure them for real-world access and scalability"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 40,
+        "duration": "4.2h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 33,
+        "duration": "3.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 38,
+        "duration": "4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 35,
+        "duration": "3.7h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 36,
+        "duration": "3.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 49,
+        "duration": "5.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 28,
+        "duration": "2.9h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Laxmi Kant Tiwari is an AI Engineer, Corporate AI Trainer and IIT Kharagpur graduate with 10+ years of industry experience building AI systems for startups and MNCs. His work covers the full modern AI stack: large language models, RAG pipelines, AI agents, fine-tuning, and taking AI applications into production.\n\nHis work has been recognised with the Accenture Innovation Award, a runner-up finish in the Texas Instruments Innovation Challenge, and a win at Eureka 2016, the startup competition at IIT Bombay.\n\nToday his teaching focuses on what it takes to be a complete AI Engineer: building with modern AI models and agents, making them fair and trustworthy with Responsible AI practices, and protecting them with AI Security, from prompt injection and data leaks to guardrails and evaluation.\n\nLaxmi has trained 200,000+ learners worldwide through KGP Talkie, his global teaching platform, his Udemy courses and corporate AI training programs. Many of his courses are Udemy Bestsellers. With 100+ AI/ML projects behind him and teaching experience at IIT, he helps students go from first principles to AI systems that are useful, responsible and secure.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Agentic AI Projects: FastAPI, MCP, AWS Deploy & Gemini 3 suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 117 students, our Udemy course reviews put it above most AI Agents & Agentic AI alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Agentic AI Projects: FastAPI, MCP, AWS Deploy & Gemini 3 is a all level AI Agents & Agentic AI course from Laxmi Kant | KGP Talkie on Udemy. It runs about 27 hours, and holds 4.6★ from 117 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AI Agents & Agentic AI",
+    "skipIf": "You already work professionally in AI Agents & Agentic AI and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "FULL STACK PYTHON ARCHITECT: DJANGO + REACT + VIBE CODING",
     "slug": "full-stack-python-architect-django-react-vibe-coding",
     "provider": "Udemy",
