@@ -1,5 +1,235 @@
 [
   {
+    "title": "[NEW] Claude Certified Architect Foundations CCAR-F Training",
+    "slug": "new-claude-certified-architect-foundations-ccar-f-training",
+    "provider": "Udemy",
+    "category": "Claude Certified Architect Foundations",
+    "categorySlug": "claude-certified-architect-foundations",
+    "instructor": "Vladimir Raykov",
+    "instructorSlug": "vladimir-raykov",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/4409760_ce1d_4.jpg",
+    "rating": 4.6,
+    "reviews": 184,
+    "level": "All Level",
+    "duration": "9 hours",
+    "updated": "12/2026",
+    "description": "[Exam Guide v1.2] Your Complete CCAR-F Exam Prep | Practice Exam, Section Quizzes And Hands-On Demos",
+    "image": "https://img-c.udemycdn.com/course/480x270/7334569_ade9_2.jpg",
+    "url": "https://trk.udemy.com/VOEy6j",
+    "language": "English",
+    "certificate": true,
+    "students": 2663,
+    "sections": 13,
+    "lectures": 119,
+    "access": "Akses",
+    "requirements": "No prior Claude experience is required. The course starts with what you are actually running and what a request carries, then builds from there. Comfort reading JSON and following a little Python or JavaScript, plus a machine where you can run Claude Code if you want to build the demos. Sitting the official exam requires your organization to be in the Claude Partner Network. That is Anthropic's rule, not a requirement of this course.",
+    "learn": [
+      "Prepare for the Claude Certified Architect, Foundations (CCAR-F) exam with 11 teaching sections, section quizzes, a full practice exam and a study guide.",
+      "Build an agentic loop that reads stop_reason, feeds tool results back, and stops for a real reason instead of an arbitrary iteration cap.",
+      "Orchestrate coordinators and subagents: split the work, restrict what each worker may touch, run them in parallel, and still know what failed.",
+      "Design tools the model picks correctly, share MCP servers across your whole team, and return errors an agent can actually act on.",
+      "Configure Claude Code for a team: CLAUDE md hierarchy, path-scoped rules, skills that load on demand, plan mode, and headless runs in CI.",
+      "Replace vague prompts with criteria the model can apply, and use few-shot examples at the point where writing more instructions stops helping.",
+      "Get structured output you can trust: JSON schemas, strict tool use, a validation retry loop, and the Message Batches API for large jobs.",
+      "Keep long sessions on track with sliding windows, decide what reaches a human, judge a confidence score, and keep every finding tied to its source.",
+      "Control what Claude Code may do with permission rules and hooks, cap automated runs with turn and spend limits, and use system prompt flags and REVIEW md."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 12,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 19,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 18,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 17,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 18,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 19,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 16,
+        "duration": "1.2h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Hello! I'm Vladimir Raykov.\n\nI have taught online for over 10 years. More than 250,000 students have taken my courses, and thousands of them have passed their certification exams. As a Udemy Instructor Partner, I teach courses for the latest Anthropic, Google Cloud and AWS certifications.\n\nMy certifications:\n\nAnthropic\n\nClaude Certified Associate, Foundations\n\nGoogle Cloud\n\nProfessional Cloud Architect\n\nProfessional Cloud Security Engineer\n\nAssociate Cloud Engineer\n\nAssociate Data Practitioner\n\nGenerative AI Leader\n\nCloud Digital Leader\n\nAWS\n\nCertified Generative AI Developer, Professional (Early Adopter)\n\nCertified AI Practitioner (Early Adopter)\n\nCertified AI Business Strategist (Early Adopter)\n\nProject management\n\nProject Management Professional (PMP®)\n\nSeveral Scrum certifications\n\nBefore I started teaching full-time, I worked for about 10 years as a product manager in software development.\n\nFor me, good teaching means one thing: you understand each topic the first time you hear it, in plain English.\n\nMy students know me for a simple framework: Introduce, Teach, Recap. I introduce each topic, teach the key concepts with clear diagrams, and end with a recap of the most important points. Quizzes at the end of each section help you remember what you learned.\n\nWhen I'm not teaching, I spend time with my two sons.\n\nI look forward to helping you get certified!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is [NEW] Claude Certified Architect Foundations CCAR-F Training suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 184 students, our Udemy course reviews put it above most Claude Certified Architect Foundations alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "[NEW] Claude Certified Architect Foundations CCAR-F Training is a all level Claude Certified Architect Foundations course from Vladimir Raykov on Udemy. It runs about 9 hours, and holds 4.6★ from 184 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Claude Certified Architect Foundations",
+    "skipIf": "You already work professionally in Claude Certified Architect Foundations and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Claude Certified Architect Foundations (CCAR-F) Exam Prep",
+    "slug": "claude-certified-architect-foundations-ccar-f-exam-prep",
+    "provider": "Udemy",
+    "category": "Claude Certified Architect Foundations",
+    "categorySlug": "claude-certified-architect-foundations",
+    "instructor": "Matheus Stangherlin",
+    "instructorSlug": "matheus-stangherlin",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/106377788_e119_11.jpg",
+    "rating": 4.5,
+    "reviews": 279,
+    "level": "All Level",
+    "duration": "19 hours",
+    "updated": "12/2026",
+    "description": "Master Claude API, Agent SDK, Claude Code, MCP, agentic architecture, prompting and reliability for the CCAR-F exam.",
+    "image": "https://img-c.udemycdn.com/course/480x270/7402527_4e23_2.jpg",
+    "url": "https://trk.udemy.com/YV6gqe",
+    "language": "English",
+    "certificate": true,
+    "students": 1651,
+    "sections": 8,
+    "lectures": 62,
+    "access": "Akses",
+    "requirements": "No previous CCAR-F certification experience is required; the course builds the necessary foundations step by step. Basic familiarity with artificial intelligence, Claude, or software development is helpful but not required. A computer with internet access is recommended for following the Claude API, Claude Code, Agent SDK, and MCP demonstrations. Basic programming knowledge is helpful for hands-on lessons, but the architectural concepts are explained from the foundations.",
+    "learn": [
+      "What you'll learn",
+      "Prepare for the Claude Certified Architect Foundations (CCAR-F) exam and understand its core domains and objectives.",
+      "Design agentic architectures using autonomy, decision-making, tool use, workflows, and reliable execution patterns.",
+      "Build and understand reusable agent loops with the Claude API, Messages API, tool_use, tool_result, and stop_reason.",
+      "Use the Claude Agent SDK to build agents, manage execution, work with tools, sessions, hooks, and subagents.",
+      "Design coordinator and specialized subagent architectures for complex multi-agent workflows and AI systems.",
+      "Apply sequential, parallel, and dynamic task decomposition to choose the right orchestration strategy for each problem.",
+      "Implement programmatic enforcement with gates, approvals, policies, PreToolUse, PostToolUse, and validation rules.",
+      "Use Claude Code effectively for AI-assisted software development, project analysis, workflows, and automation.",
+      "Understand Model Context Protocol (MCP) and connect Claude to external tools, systems, data, and context sources.",
+      "Create effective prompts and structured outputs for predictable, reliable, and production-ready Claude applications.",
+      "Manage context, state, sessions, Continue, Resume, and Fork to build reliable multi-turn Claude applications.",
+      "Evaluate architecture trade-offs involving cost, latency, complexity, reliability, autonomy, security, and maintainability."
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 8,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 11,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 10,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 8,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 9,
+        "duration": "2.8h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 7,
+        "duration": "2.2h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 9,
+        "duration": "2.5h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi! I'm Matheus Stangherlin, a technology educator, digital entrepreneur, bestselling Udemy instructor, and EdTech founder. Through my online courses, I've helped more than 85,000 learners worldwide develop practical skills in artificial intelligence, automation, software development, and digital technology.\n\nMy journey began in international trade, e-commerce, and financial markets. Over time, my curiosity about technology and innovation led me into software development, artificial intelligence, and educational entrepreneurship. Today, with over four years of experience in online education, I've created more than 60 courses in six languages, earning over 20,000 student reviews and multiple Bestseller recognitions on Udemy.\n\nBeyond teaching, I'm the founder of Longyu, an AI-powered platform for learning Mandarin Chinese, and Atomurus, an educational platform dedicated to making chemistry more accessible, interactive, and engaging. Both projects reflect my belief that technology can transform the way people learn.\n\nMy teaching style is practical, clear, and hands-on. I break complex topics into simple steps, explain the reasoning behind each concept, and guide you through real-world projects. I don't want you to simply understand technology — I want you to feel confident using it to build something meaningful.\n\nI believe artificial intelligence is opening extraordinary opportunities for anyone willing to learn, experiment, and create. Whether you're taking your first steps into technology, advancing your career, or building your own business, my goal is to help you develop the skills to turn your ideas into reality.\n\nI'm excited to be part of your learning journey, and I can't wait to see what you'll build!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Claude Certified Architect Foundations (CCAR-F) Exam Prep suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.5★ average from 279 students, our Udemy course reviews put it above most Claude Certified Architect Foundations alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Claude Certified Architect Foundations (CCAR-F) Exam Prep is a all level Claude Certified Architect Foundations course from Matheus Stangherlin on Udemy. It runs about 19 hours, and holds 4.5★ from 279 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Claude Certified Architect Foundations",
+    "skipIf": "You already work professionally in Claude Certified Architect Foundations and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "Intro to AI Agents and Agentic AI",
     "slug": "intro-to-ai-agents-and-agentic-ai",
     "provider": "Udemy",
