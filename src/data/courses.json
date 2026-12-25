@@ -1,5 +1,581 @@
 [
   {
+    "title": "Introduction to Cloud Computing on AWS for Beginners [2026]",
+    "slug": "introduction-to-cloud-computing-on-aws-for-beginners-2026",
+    "provider": "Udemy",
+    "category": "Cloud Computing",
+    "categorySlug": "cloud-computing",
+    "instructor": "Neal Davis | AWS Certified Solutions Architect & Developer",
+    "instructorSlug": "neal-davis-aws-certified-solutions-architect-developer",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/23565832_b988_5.jpg",
+    "rating": 4.6,
+    "reviews": 40796,
+    "level": "All Level",
+    "duration": "10 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Learn Cloud Computing Concepts and AWS Basics | Master AWS Fundamentals and Hands-on Skills on Amazon Web Services (AWS)",
+    "image": "https://img-c.udemycdn.com/course/480x270/3329962_a6e7_5.jpg",
+    "url": "https://trk.udemy.com/5k6r7D",
+    "language": "English",
+    "certificate": true,
+    "students": 238338,
+    "sections": 12,
+    "lectures": 97,
+    "access": "Akses",
+    "requirements": "This course is designed for individuals who are new to the world of cloud computing and AWS Absolutely no prior experience necessary",
+    "learn": [
+      "This course covers fundamental concepts of cloud computing and is designed for absolute beginners",
+      "Learn the basics of Amazon Web Services (AWS), the world's leading cloud computing platform",
+      "Gain an understanding of the fundamental systems on which the cloud is based, including storage, networking, and compute",
+      "Develop hands-on skills using core Amazon Web Services (AWS) services",
+      "Build knowledge from beginner level to advanced concepts"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 16,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 10,
+        "duration": "1.1h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 12,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 13,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 14,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 17,
+        "duration": "1.7h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 15,
+        "duration": "1.5h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, my name's Neal. I am the founder of Digital Cloud Training, a highly experienced AWS Cloud Solutions Architect and a successful IT instructor. I've been working in IT for over 20 years in a variety of roles ranging from support to architecture. Over the last 15 years, I have mainly worked as a Solutions Architect in the systems integration space designing solutions for enterprise organizations.\n\nMy experience in IT has included working with virtualization and cloud computing since it's inception. In my most recent consulting role I worked as an Enterprise Architect designing Hybrid IT and Digital Transformation solutions.\n\nI have always enjoyed earning IT certifications and they have helped me immensely with moving upwards throughout my career. These days, my passion is to help others to achieve their career goals through in-depth AWS certification training resources.\n\nThat's why I started digitalcloud.training - to provide certification training resources for Amazon Web Services (AWS) certifications that represent a higher quality standard than is otherwise available in the market.\n\nConnect with me on Facebook, LinkedIn, Youtube or Twitter.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Introduction to Cloud Computing on AWS for Beginners [2026] suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 40,796 students, our Udemy course reviews put it above most Cloud Computing alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Introduction to Cloud Computing on AWS for Beginners [2026] is a all level Cloud Computing course from Neal Davis | AWS Certified Solutions Architect & Developer on Udemy. It runs about 10 hours, and holds 4.6★ from 40,796 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Cloud Computing",
+    "skipIf": "You already work professionally in Cloud Computing and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "AWS From Zero to Hero - The Complete Guide",
+    "slug": "aws-from-zero-to-hero-the-complete-guide",
+    "provider": "Udemy",
+    "category": "Amazon AWS",
+    "categorySlug": "amazon-aws",
+    "instructor": "Memi Lavi",
+    "instructorSlug": "memi-lavi",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/29720180_6882.jpg",
+    "rating": 4.6,
+    "reviews": 828,
+    "level": "All Level",
+    "duration": "21.5 hours",
+    "updated": "12/2026",
+    "description": "Hands-On AWS Mastery – Learn Real-World Cloud Skills from a Certified AWS Architect.",
+    "image": "https://img-c.udemycdn.com/course/480x270/6546289_05cc_2.jpg",
+    "url": "https://trk.udemy.com/X4bkLM",
+    "language": "English",
+    "certificate": true,
+    "students": 7862,
+    "sections": 29,
+    "lectures": 298,
+    "access": "Akses",
+    "requirements": "Some development knowledge - doesn't matter in which language No prior cloud knowledge or experience is required :-)",
+    "learn": [
+      "What is the cloud and what it's good for",
+      "Basic terminology of the cloud: Regions, Zones, etc.",
+      "Fundamentals of AWS - Accounts, Cloud Shell, Budgets and more",
+      "Working with the Management Console",
+      "Compute Services - EC2, Beanstalk, ECS, EKS, Lambda Functions and more",
+      "Networking - VPC, Subnets, Security Groups, Load balancers and more",
+      "Data Store - RDS, Aurora, DynamoDB, ElastiCache and more",
+      "Storing objects with S3",
+      "Messaging - SQS, SNS, EventBridge",
+      "Identity management with IAM and Cognito",
+      "Implementing security in the cloud",
+      "Designing disaster recovery strategy with Route53 and Global Accelerators",
+      "Managing costs",
+      "Architecting applications in the cloud",
+      "Migrating from on-premise to the cloud"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 43,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 52,
+        "duration": "3.7h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 36,
+        "duration": "2.6h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 42,
+        "duration": "3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 33,
+        "duration": "2.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 43,
+        "duration": "3.1h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 49,
+        "duration": "3.6h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Senior Software & Cloud Architect with more than 20 years of experience in the Software Industry.\n\nIn 2018 I founded my own software and cloud architecture boutique company, which grew 100s% every year, until it was sold a few years later to one of the largest IT companies in the country for millions of dollars.\n\nCertified Azure Solutions Architect Expert.\n\nWorked with all kinds of clients - govt. entities, start-ups, banks, telcos and more - designing the architecture of their systems and working closely with the development teams.\n\nFrequent speaker in many tech conferences & meetups, and a real software enthusiast.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is AWS From Zero to Hero - The Complete Guide suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.6★ average from 828 students, our Udemy course reviews put it above most Amazon AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "AWS From Zero to Hero - The Complete Guide is a all level Amazon AWS course from Memi Lavi on Udemy. It runs about 21.5 hours, and holds 4.6★ from 828 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Amazon AWS",
+    "skipIf": "You already work professionally in Amazon AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Introduction to AWS: 6 Hour Crash Course with Labs & Quizzes",
+    "slug": "introduction-to-aws-6-hour-crash-course-with-labs-quizzes",
+    "provider": "Udemy",
+    "category": "Amazon AWS",
+    "categorySlug": "amazon-aws",
+    "instructor": "Rick Crisci",
+    "instructorSlug": "rick-crisci",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/26453858_78c2_2.jpg",
+    "rating": 4.7,
+    "reviews": 22024,
+    "level": "All Level",
+    "duration": "7 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "AWS for beginners • Hands-on labs • EC2 • S3 • VPC • Lambda • Amazon Bedrock • Generative AI - Fresh Updates for 2027!",
+    "image": "https://img-c.udemycdn.com/course/480x270/3472502_7ed9_7.jpg",
+    "url": "https://trk.udemy.com/dyQB9y",
+    "language": "English",
+    "certificate": true,
+    "students": 88694,
+    "sections": 13,
+    "lectures": 60,
+    "access": "Akses",
+    "requirements": "No AWS experience needed! Any computer works — Windows, macOS or Linux",
+    "learn": [
+      "Learn basic concepts of key AWS services quickly",
+      "Use the AWS console to create EC2 instances, S3 buckets, and more!",
+      "Use downloadable PDF study quides to reinforce what you learn",
+      "Learn how you can become AWS Certified",
+      "Follow the demos or use written PDF lab guides to try these tasks in your AWS account",
+      "Complete quizzes at the end of each key lesson to test your knowledge"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 9,
+        "duration": "1h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 11,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 6,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 8,
+        "duration": "0.9h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 10,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 7,
+        "duration": "0.8h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 9,
+        "duration": "1h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "I am the owner of TrainerTests and have delivered thousands of hours of official live training to my students, and I love teaching people new skills.\n\nI provide video training unlike any other organization. I believe in using high quality illustrations and animations to simplify complex concepts. In my courses you will get the technical depth that you need, with a focus on making sure that you completely understand the underlying concepts.\n\nPlease feel free to connect with me on LinkedIn, I always enjoy making new contacts with my students!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Introduction to AWS: 6 Hour Crash Course with Labs & Quizzes suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 22,024 students, our Udemy course reviews put it above most Amazon AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Introduction to AWS: 6 Hour Crash Course with Labs & Quizzes is a all level Amazon AWS course from Rick Crisci on Udemy. It runs about 7 hours, and holds 4.7★ from 22,024 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Amazon AWS",
+    "skipIf": "You already work professionally in Amazon AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Ultimate AWS Certified Developer Associate 2027 DVA-C03",
+    "slug": "ultimate-aws-certified-developer-associate-2027-dva-c03",
+    "provider": "Udemy",
+    "category": "AWS",
+    "categorySlug": "aws",
+    "instructor": "Stephane Maarek",
+    "instructorSlug": "stephane-maarek",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/16122994_284f_18.jpg",
+    "rating": 4.7,
+    "reviews": 125536,
+    "level": "All Level",
+    "duration": "29.5 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Full Practice Exam with Explanations included! PASS the Amazon Web Services Certified Developer Certification DVA-C03",
+    "image": "https://img-c.udemycdn.com/course/480x270/1921420_384a_14.jpg",
+    "url": "https://trk.udemy.com/VOEPZk",
+    "language": "English",
+    "certificate": true,
+    "students": 700036,
+    "sections": 36,
+    "lectures": 430,
+    "access": "Akses",
+    "requirements": "Know the basics of programming (functions, environment variables, CLI & JSON) No AWS cloud experience is necessary, we'll use the AWS Free Tier Windows / Linux / Mac OS X Machine",
+    "learn": [
+      "Pass the AWS Certified Developer Associate Certification (DVA-C03)",
+      "Full Practice Exam with Explanations included!",
+      "All 700+ slides available as downloadable PDF",
+      "Apply the right AWS services for your future real-world AWS projects",
+      "Deploy an application using Elastic Beanstalk and AWS CICD tools with full automation",
+      "Understand Serverless API using AWS Lambda, API Gateway, DynamoDB & Cognito",
+      "Write infrastructure as code using AWS CloudFormation",
+      "Implement messaging and integration patterns using AWS SQS, SNS & Kinesis",
+      "Master the CLI, SDK and IAM security best practices in EC2",
+      "Monitor, Trace and Audit your microservices using CloudWatch, X-Ray and CloudTrail",
+      "Secure your entire AWS Cloud using KMS, Encryption SDK, IAM Policies & SSM",
+      "Call, secure and monitor Generative AI in your applications with Amazon Bedrock, and develop with Kiro"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 69,
+        "duration": "4.8h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 46,
+        "duration": "3.2h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 56,
+        "duration": "3.9h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 63,
+        "duration": "4.3h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 68,
+        "duration": "4.7h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 71,
+        "duration": "4.9h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 57,
+        "duration": "3.7h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Long: budget several weeks to finish"
+    ],
+    "instructorBio": "Hi, I'm Stéphane, and I'm really glad you're here! Whether you are taking your very first steps in the cloud or going for your next certification, you are in the right place. I'm an AWS Hero and 11x AWS Certified, and I've had the joy of helping more than 3.7 million learners so far. Your 1.1 million reviews (4.7 on average) are what keep me going.\n\nHow we'll learn together. We start from zero, no experience needed. I explain why each service exists, show it to you live in the AWS console, and tell you what the exam really asks. I keep my courses up to date as AWS and the exams change, and most come with practice exams, so you can walk into exam day feeling confident.\n\nNot sure where to start? Here is the path I recommend\n\nNew to the cloud: Cloud Practitioner, then AI Practitioner. On the business side? AI Business Strategist.\n\nAssociate: Solutions Architect first, then Developer, CloudOps Engineer, Data Engineer or Machine Learning Engineer, depending on your job.\n\nProfessional: Solutions Architect Professional, DevOps Engineer Professional or Generative AI Developer Professional.\n\nSpecialty: Security or Advanced Networking.\n\nHands-on deep dives: CloudFormation, EC2, Lambda, ECS and EKS.\n\nClaude certifications. Getting ready for an Anthropic Claude exam? I've got you covered, with practice exams for Claude Certified Associate, Developer and Architect, at Foundations and Professional level.\n\nApache Kafka. Kafka is one of my favorite technologies. Start with Apache Kafka for Beginners. If you're a developer, continue with Kafka Connect, Kafka Streams, ksqlDB and Schema Registry. If you run clusters, continue with Cluster Setup, Monitoring and Security. There are practice tests for the Confluent CCDAK and CCOAK certifications too.\n\nA bit about me. I'm a solutions architect and software developer who loves teaching. I served on the Program Committee of the Kafka Summit in New York, London and San Francisco, and co-founded Conduktor, a prominent company in the Kafka ecosystem. Many of my courses are also available in Korean, Japanese, Spanish, Portuguese, French and more. When I'm not teaching, you'll find me at the piano, composing music as Makera.\n\nSee you in class, and happy learning!",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Ultimate AWS Certified Developer Associate 2027 DVA-C03 suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 125,536 students, our Udemy course reviews put it above most AWS alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Ultimate AWS Certified Developer Associate 2027 DVA-C03 is a all level AWS course from Stephane Maarek on Udemy. It runs about 29.5 hours, and holds 4.7★ from 125,536 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through AWS",
+    "skipIf": "You already work professionally in AWS and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
+    "title": "Argo CD and Argo Rollouts for GitOps: The Definitive Guide",
+    "slug": "argo-cd-and-argo-rollouts-for-gitops-the-definitive-guide",
+    "provider": "Udemy",
+    "category": "Argo CD",
+    "categorySlug": "argo-cd",
+    "instructor": "Lauro Fialho Müller",
+    "instructorSlug": "lauro-fialho-mller",
+    "instructorImage": "https://img-c.udemycdn.com/user/200_H/12092014_d319.jpg",
+    "rating": 4.7,
+    "reviews": 380,
+    "level": "All Level",
+    "duration": "9 hours",
+    "updated": "12/2026",
+    "bestseller": true,
+    "description": "Master GitOps, Blue-Green & Canary deployments using Argo CD, Argo Rollouts, Helm, Prometheus, and the Gateway API",
+    "image": "https://img-c.udemycdn.com/course/480x270/6841333_ca62.jpg",
+    "url": "https://trk.udemy.com/L0VyK0",
+    "language": "English",
+    "certificate": true,
+    "students": 7437,
+    "sections": 15,
+    "lectures": 113,
+    "access": "Akses",
+    "requirements": "Solid understanding of Docker, Kubernetes and Helm concepts Familiarity with the command line interface (CLI) and basic git operations A computer capable of running Minikube (or a similar local Kubernetes cluster) for hands-on labs",
+    "learn": [
+      "Master GitOps principles and transition from CI-based Push models to the Argo CD Pull model",
+      "Deploy, manage, and sync Kubernetes applications declaratively using the Argo CD Application CRD",
+      "Integrate Helm Charts into Argo CD and manage custom value overrides and precedence rules",
+      "Automate the deployment lifecycle with Auto-Sync, Resource Pruning, and Self-Healing policies",
+      "Securely connect Argo CD to private Git repositories using HTTPS tokens and SSH deploy keys",
+      "Implement Multi-Tenancy and security guardrails using Argo CD Projects and source restrictions",
+      "Orchestrate complex deployment sequences using Sync Waves and Sync Hooks for database migrations",
+      "Overcome standard Kubernetes Deployment limitations by implementing Progressive Delivery",
+      "Execute Blue-Green deployments with active/preview services and automated promotion logic",
+      "Configure robust Canary releases with weighted steps, pauses, and manual promotion workflows",
+      "Implement precision traffic splitting using the Kubernetes Gateway API, Traefik, and Argo Rollouts",
+      "Enable Header-Based Routing to allow QA teams to target Canary revisions specifically",
+      "Integrate Prometheus to scrape application metrics and visualize data for deployment decisions",
+      "Create Self-Healing pipelines using AnalysisTemplates to automatically rollback failed deployments"
+    ],
+    "curriculum": [
+      {
+        "title": "Getting started",
+        "lectures": 17,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Core foundations",
+        "lectures": 18,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Building real projects",
+        "lectures": 16,
+        "duration": "1.3h"
+      },
+      {
+        "title": "Intermediate techniques",
+        "lectures": 12,
+        "duration": "1h"
+      },
+      {
+        "title": "Deep dive & best practices",
+        "lectures": 17,
+        "duration": "1.4h"
+      },
+      {
+        "title": "Capstone project",
+        "lectures": 15,
+        "duration": "1.2h"
+      },
+      {
+        "title": "Next steps",
+        "lectures": 18,
+        "duration": "1.4h"
+      }
+    ],
+    "pros": [
+      "Clear explanations that start from zero",
+      "Hands-on exercises after every major topic",
+      "Fresh 12/2026 content and lifetime access"
+    ],
+    "cons": [
+      "Pace accelerates in the middle sections",
+      "Limited advanced, production-scale projects",
+      "Short — best as a supplement, not a full path"
+    ],
+    "instructorBio": "Lauro is an experienced DevOps and Cloud Engineer with focus on AWS, CI/CD, Kubernetes, and a wide range of knowledge in multiple programming languages. He currently works as a Senior Infrastructure consultant at Thoughtworks, and his primary interests are Cloud Computing, Systems Design, FinOps, and AI. He is always looking forward to sharing his knowledge with the community and contributing to the personal and professional development of all programmers.",
+    "ratingBreakdown": {
+      "1": 1,
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 88
+    },
+    "quality": {
+      "content": 0
+    },
+    "faq": [
+      {
+        "q": "Is Argo CD and Argo Rollouts for GitOps: The Definitive Guide suitable for beginners?",
+        "a": "Yes — it is rated \"All Level\" and starts from the fundamentals, though beginners should budget extra time for the practice exercises."
+      },
+      {
+        "q": "How often is the course updated?",
+        "a": "Last updated 12/2026. Lifetime access means future refreshes are included at no extra cost."
+      },
+      {
+        "q": "Is it worth the price?",
+        "a": "At $0 with a 4.7★ average from 380 students, our Udemy course reviews put it above most Argo CD alternatives."
+      }
+    ],
+    "moneyBack": true,
+    "summary": "Argo CD and Argo Rollouts for GitOps: The Definitive Guide is a all level Argo CD course from Lauro Fialho Müller on Udemy. It runs about 9 hours, and holds 4.7★ from 380 students in our Udemy course reviews.",
+    "bestFor": "all level learners who want one guided path through Argo CD",
+    "skipIf": "You already work professionally in Argo CD and need advanced architecture patterns",
+    "suits": "Complete beginners, career switchers, and self-taught devs who want structure"
+  },
+  {
     "title": "Claude Certified Architect Foundations (CCAR-F) Exam Guide",
     "slug": "claude-certified-architect-foundations-ccar-f-exam-guide",
     "provider": "Udemy",
